@@ -6,7 +6,7 @@
   "description": "Official corporate website of PT Petroshield Global Nusantara — Reliable Partner in the Coal Mining Industry.",
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/prerender-seo.mjs",
+    "build": "node ./node_modules/vite/bin/vite.js build && node scripts/prerender-seo.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
