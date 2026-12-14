@@ -87,27 +87,27 @@ export default function AboutPage() {
   const highlights = [
     {
       icon: Layers,
-      label: lang === 'id' ? 'Batubara Multi-GAR' : 'Multi-GAR Coal',
+      label: lang === 'id' ? 'Batubara & Energi Lainnya' : 'Coal & Energy Trading',
       desc:
         lang === 'id'
-          ? 'Beragam nilai kalori terkontrol untuk kebutuhan spesifik'
-          : 'Quality-controlled calorific tiers tailored to buyer specs',
-    },
-    {
-      icon: Globe2,
-      label: lang === 'id' ? 'Pasar Domestik & Ekspor' : 'Domestic & Export',
-      desc:
-        lang === 'id'
-          ? 'Melayani konsumen industri dalam negeri dan internasional'
-          : 'Structured supply for domestic utilities and global buyers',
+          ? 'Perdagangan batubara multi-GAR serta komoditas energi terukur mutunya'
+          : 'Quality-controlled multi-GAR coal and broader energy supply',
     },
     {
       icon: ShieldCheck,
-      label: lang === 'id' ? 'Keselamatan & GCG' : 'Safety & GCG',
+      label: lang === 'id' ? 'PJK3 & Jasa Keamanan' : 'PJK3 & Security Services',
       desc:
         lang === 'id'
-          ? 'Operasional patuh hukum dengan prioritas K3 & lingkungan'
-          : 'Regulatory compliance, OHS priority, and corporate integrity',
+          ? 'Solusi keselamatan kerja (K3), inspeksi kepatuhan, dan pengamanan aset'
+          : 'Occupational safety compliance (PJK3) and disciplined site security',
+    },
+    {
+      icon: Globe2,
+      label: lang === 'id' ? 'Pest Control & Wellness' : 'Pest Control & Wellness',
+      desc:
+        lang === 'id'
+          ? 'Pengendalian hama fasilitas dan program kesehatan kerja karyawan terpadu'
+          : 'Integrated facility pest management and corporate workforce wellness',
     },
   ];
 
@@ -171,8 +171,8 @@ export default function AboutPage() {
                 ))}
                 <p>
                   {lang === 'id'
-                    ? 'Melalui tata kelola perusahaan yang baik (Good Corporate Governance), PT Petroshield Global Nusantara terus memperkuat daya saing operasional pertambangan dengan menempatkan prinsip keselamatan kerja (K3), kelestarian lingkungan, serta keandalan pasokan sebagai fondasi kemitraan jangka panjang.'
-                    : 'Through disciplined Good Corporate Governance (GCG), PT Petroshield Global Nusantara continuously strengthens operational reliability by placing occupational health and safety, environmental stewardship, and consistent supply fulfillment at the core of every long-term partnership.'}
+                    ? 'Sebagai perusahaan multidisiplin berlandaskan Good Corporate Governance (GCG), PT Petroshield Global Nusantara mengintegrasikan keandalan perdagangan energi dengan layanan PJK3, pest control, jasa keamanan, dan wellness program untuk mendukung kelangsungan usaha mitra secara aman dan berkelanjutan.'
+                    : 'As a multi-disciplinary enterprise grounded in Good Corporate Governance (GCG), PT Petroshield Global Nusantara integrates dependable energy trading with PJK3 safety services, pest control, security guarding, and corporate wellness programs to keep client operations safe, compliant, and resilient.'}
                 </p>
               </div>
 

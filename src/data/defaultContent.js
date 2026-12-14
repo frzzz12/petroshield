@@ -1,33 +1,35 @@
 /**
- * Default bilingual corporate content sourced directly from
- * "PT. Petroshield Global Nusantara - Company Profile.pdf"
- * and official corporate email (marketing.prod@petroshield.id).
- *
- * Fields marked as pending confirmation in the source PDF are clearly flagged
- * and editable via the Admin Dashboard (/admin).
+ * Bilingual corporate content for PT Petroshield Global Nusantara:
+ * Multi-disciplinary enterprise covering Coal & Broader Energy Trading,
+ * PJK3 (Occupational Safety & Health), Pest Control, Security Services,
+ * and Corporate Wellness Programs.
  */
 export const defaultCmsContent = {
   company: {
     name: 'PT Petroshield Global Nusantara',
     tagline: {
-      en: 'Reliable Partner in the Coal Mining Industry',
-      id: 'Mitra Tepercaya di Industri Pertambangan Batubara',
+      en: 'Reliable Partner in Energy & Multi-Disciplinary Services',
+      id: 'Mitra Tepercaya di Perdagangan Energi & Jasa Multidisiplin',
     },
     subHeader: {
-      en: 'Multi-GAR coal · Domestic and international markets',
-      id: 'Batubara Multi-GAR · Pasar domestik dan internasional',
+      en: 'Energy Trading · PJK3 · Pest Control · Security · Wellness Program',
+      id: 'Perdagangan Energi · PJK3 · Pest Control · Jasa Keamanan · Wellness Program',
     },
     industry: {
-      en: 'Coal Mining Industry',
-      id: 'Industri Pertambangan Batubara',
+      en: 'Energy Trading & Multi-Disciplinary Services',
+      id: 'Perdagangan Energi & Layanan Multidisiplin',
+    },
+    businessScope: {
+      en: 'Coal & Energy Trading, PJK3, Pest Control, Security Services, Wellness Program',
+      id: 'Batubara & Energi Lainnya, PJK3, Pest Control, Jasa Keamanan, Wellness Program',
     },
     established: {
       en: 'Confirmed upon formal corporate inquiry',
       id: 'Tersedia berdasarkan permintaan resmi',
     },
     miningSite: {
-      en: 'Indonesia — Site coordinates upon formal inquiry',
-      id: 'Indonesia — Detail lokasi tambang tersedia sesuai permintaan resmi',
+      en: 'Indonesia — Operational hubs & project sites nationwide',
+      id: 'Indonesia — Jaringan operasional & lokasi proyek nasional',
     },
     telephone: '+62 (Available upon inquiry)',
     email: 'marketing.prod@petroshield.id',
@@ -37,8 +39,8 @@ export const defaultCmsContent = {
       id: 'Kantor Perwakilan Korporasi, Indonesia',
     },
     contactPerson: {
-      en: 'Marketing & Production Desk',
-      id: 'Divisi Pemasaran & Produksi',
+      en: 'Marketing & Multi-Service Desk',
+      id: 'Divisi Pemasaran & Layanan Terpadu',
     },
     socials: {
       linkedin: '',
@@ -52,105 +54,40 @@ export const defaultCmsContent = {
     slides: [
       {
         image: '/assets/img/dump-truck-pit-mine.jpg',
-        alt: 'Heavy haul dump truck transporting coal along open-pit mining haul road',
+        alt: 'Heavy haul dump truck operating along energy logistics corridor',
         eyebrow: {
-          en: 'Coal Mining Industry · Multi-GAR Supply',
-          id: 'Industri Pertambangan Batubara · Pasokan Multi-GAR',
+          en: 'Energy Trading & Multi-Disciplinary Partner',
+          id: 'Perdagangan Energi & Mitra Jasa Multidisiplin',
         },
         title: 'PT Petroshield Global Nusantara',
         subtitle: {
-          en: 'Reliable Partner in the Coal Mining Industry',
-          id: 'Mitra Tepercaya di Industri Pertambangan Batubara',
+          en: 'Coal & Energy Trading · PJK3 · Security · Pest Control · Wellness',
+          id: 'Energi & Batubara · PJK3 · Keamanan · Pest Control · Wellness Program',
         },
         lead: {
-          en: 'Focused on the production and supply of consistent, quality-controlled multi-GAR coal for domestic consumption and international export markets.',
-          id: 'Berfokus pada produksi dan pasokan batubara multi-GAR yang konsisten dan terkontrol kualitasnya untuk kebutuhan domestik maupun pasar ekspor internasional.',
+          en: 'Delivering quality-controlled coal and broader energy commodity trading alongside integrated PJK3 safety services, pest control, security guarding, and corporate wellness programs.',
+          id: 'Menghadirkan perdagangan batubara maupun energi lainnya yang terkontrol mutunya, serta layanan PJK3, pest control, jasa keamanan, dan wellness program terpadu.',
         },
       },
       {
         image: '/assets/img/heavy-machinery-used-construction-industry-engineering.jpg',
-        alt: 'Mining haul trucks operating across terraced coal pit benches',
-        eyebrow: {
-          en: 'Domestic & International Markets',
-          id: 'Pasar Domestik & Internasional',
-        },
-        title: 'PT Petroshield Global Nusantara',
-        subtitle: {
-          en: 'Consistent Quality. Responsible Operations.',
-          id: 'Kualitas Konsisten. Operasional Bertanggung Jawab.',
-        },
-        lead: {
-          en: 'Supported by professional operational practices, occupational health and safety standards, and Good Corporate Governance principles.',
-          id: 'Didukung praktik operasional profesional, standar keselamatan dan kesehatan kerja, serta prinsip Tata Kelola Perusahaan yang Baik (GCG).',
-        },
+        alt: 'Industrial operations and heavy machinery fleet at operational site',
       },
       {
         image: '/assets/img/portrait-engineers-work-hours-job-site.jpg',
-        alt: 'Mining safety engineer overseeing heavy excavator operations at pit face',
-        eyebrow: {
-          en: 'Occupational Health & Safety Priority',
-          id: 'Prioritas Keselamatan & Kesehatan Kerja',
-        },
-        title: 'PT Petroshield Global Nusantara',
-        subtitle: {
-          en: 'Safe, Responsible & Sustainable Mining',
-          id: 'Pertambangan Aman, Bertanggung Jawab & Berkelanjutan',
-        },
-        lead: {
-          en: 'Prioritizing occupational health, safety, and environmental protection across every operational activity.',
-          id: 'Mengutamakan prinsip keselamatan kerja, kesehatan, dan perlindungan lingkungan di setiap aktivitas operasional.',
-        },
+        alt: 'PJK3 occupational health and safety officer inspecting industrial site operations',
       },
       {
         image: '/assets/img/mining-1.jpg',
-        alt: 'Heavy wheel loader operating at PT Petroshield Global Nusantara coal mining pit',
-        eyebrow: {
-          en: 'Quality-Controlled Production',
-          id: 'Produksi Terkontrol Mutu',
-        },
-        title: 'PT Petroshield Global Nusantara',
-        subtitle: {
-          en: 'Multi-GAR Coal for Diverse Energy Needs',
-          id: 'Batubara Multi-GAR untuk Beragam Kebutuhan Energi',
-        },
-        lead: {
-          en: 'Available in various calorific values (GAR) with consistent quality verification for domestic and export customers.',
-          id: 'Tersedia dalam beragam nilai kalori (GAR) dengan verifikasi kualitas konsisten bagi pelanggan domestik maupun ekspor.',
-        },
+        alt: 'Heavy wheel loader handling bulk energy commodities at operational yard',
       },
       {
         image: '/assets/img/mining-3.jpg',
-        alt: 'Open-pit coal mining haulage and mountain excavation site at dusk',
-        eyebrow: {
-          en: 'Integrated Pit Haulage',
-          id: 'Logistik & Pengangkutan Pit Terintegrasi',
-        },
-        title: 'PT Petroshield Global Nusantara',
-        subtitle: {
-          en: 'Competitive & Dependable Supply Chain',
-          id: 'Rantai Pasok Kompetitif & Andal',
-        },
-        lead: {
-          en: 'Building long-term partnerships grounded in professionalism, contract reliability, and mutual trust.',
-          id: 'Membangun kemitraan jangka panjang berlandaskan profesionalisme, keandalan pengiriman, dan kepercayaan bersama.',
-        },
+        alt: 'Open-pit site logistics and resource handling corridor at dusk',
       },
       {
         image: '/assets/img/mining-6.jpg',
-        alt: 'Aerial view of terraced coal mining operations and haul roads at sunset',
-        eyebrow: {
-          en: 'Sustainable Energy Partnership',
-          id: 'Kemitraan Energi Berkelanjutan',
-        },
-        title: 'PT Petroshield Global Nusantara',
-        subtitle: {
-          en: 'Creating Shared Value for Stakeholders',
-          id: 'Menciptakan Nilai Tambah bagi Pemangku Kepentingan',
-        },
-        lead: {
-          en: 'Committed to minimizing environmental impact while creating lasting value for customers, communities, and stakeholders.',
-          id: 'Berkomitmen meminimalkan dampak lingkungan sekaligus menciptakan nilai tambah berkelanjutan bagi seluruh pemangku kepentingan.',
-        },
+        alt: 'Panoramic aerial view of integrated industrial and energy site',
       },
     ],
   },
@@ -161,23 +98,23 @@ export const defaultCmsContent = {
       id: 'Ikhtisar Perusahaan',
     },
     headline: {
-      en: 'A coal mining company focused on the production and supply of multi-GAR coal.',
-      id: 'Perusahaan pertambangan batubara yang berfokus pada produksi dan pasokan batubara multi-GAR.',
+      en: 'A multi-disciplinary company uniting energy trading with integrated safety, security, facility, and workforce wellness services.',
+      id: 'Perusahaan multidisiplin yang memadukan perdagangan energi dengan layanan keselamatan, keamanan, sanitasi fasilitas, dan kesehatan kerja terpadu.',
     },
     paragraphs: {
       en: [
-        'PT Petroshield Global Nusantara serves both domestic and international markets with reliable thermal coal supply tailored to industrial and power generation specifications.',
-        'Supported by professional operational practices, rigorous quality control, and strict adherence to occupational safety and environmental stewardship, the Company is committed to becoming a reliable, competitive, and sustainable business partner in the energy industry.',
+        'PT Petroshield Global Nusantara operates beyond coal production and supply—actively serving domestic and international markets across broader energy commodity trading while providing integrated industrial and corporate support services.',
+        'Through our multi-disciplinary capabilities covering Coal & Energy Trading, PJK3 (Occupational Health & Safety services), Pest Control, Security Services, and Corporate Wellness Programs, we partner with industrial enterprises, commercial facilities, and energy stakeholders under Good Corporate Governance (GCG).',
       ],
       id: [
-        'PT Petroshield Global Nusantara melayani pasar domestik dan internasional dengan pasokan batubara termal tepercaya yang disesuaikan dengan kebutuhan industri maupun pembangkit listrik.',
-        'Didukung oleh praktik operasional profesional, kontrol kualitas yang ketat, serta kepatuhan terhadap keselamatan kerja dan pelestarian lingkungan, Perusahaan berkomitmen menjadi mitra bisnis yang andal, kompetitif, dan berkelanjutan di industri energi.',
+        'PT Petroshield Global Nusantara tidak hanya bergerak di bidang batubara, melainkan juga memperluas layanan pada perdagangan komoditas energi lainnya serta jasa operasional korporasi secara multidisiplin untuk pasar domestik dan internasional.',
+        'Melalui pilar usaha terpadu yang mencakup Perdagangan Batubara & Energi Lainnya, PJK3 (Perusahaan Jasa Keselamatan dan Kesehatan Kerja), Pest Control, Jasa Keamanan, dan Wellness Program, kami menjadi mitra profesional yang andal, aman, dan berlandaskan prinsip Good Corporate Governance (GCG).',
       ],
     },
     image: '/assets/img/mining-2.jpg',
     imageAlt: {
-      en: 'Heavy mining excavator loading haul truck at coal operation site',
-      id: 'Ekskavator tambang memuat material ke dump truck berat di lokasi operasi',
+      en: 'Industrial energy logistics and site operation equipment',
+      id: 'Operasional logistik energi dan alat berat industri',
     },
   },
 
@@ -191,95 +128,95 @@ export const defaultCmsContent = {
       id: 'Visi & Misi Perusahaan',
     },
     subtitle: {
-      en: 'Strategic direction guiding every aspect of our coal mining operations, safety culture, and stakeholder partnerships.',
-      id: 'Arah strategis yang menjadi pedoman setiap aspek operasional pertambangan, budaya keselamatan, dan kemitraan usaha kami.',
+      en: 'Strategic direction uniting energy supply reliability, workplace safety compliance, facility protection, and human wellness.',
+      id: 'Arah strategis yang menyatukan keandalan pasokan energi, kepatuhan K3, perlindungan fasilitas, dan kesejahteraan tenaga kerja.',
     },
     vision: {
-      en: 'To become a leading, trusted, and competitive coal mining company by prioritizing sustainability, occupational safety, and customer satisfaction.',
-      id: 'Menjadi perusahaan pertambangan batubara yang terdepan, tepercaya, dan berdaya saing dengan mengutamakan keberlanjutan, keselamatan kerja, serta kepuasan pelanggan.',
+      en: 'To become a leading, trusted, and competitive multi-disciplinary partner across energy trading and integrated industrial services by prioritizing sustainability, occupational safety, service integrity, and customer satisfaction.',
+      id: 'Menjadi mitra multidisiplin yang terdepan, tepercaya, dan berdaya saing di bidang perdagangan energi serta jasa industri terpadu dengan mengutamakan keberlanjutan, keselamatan kerja, integritas layanan, dan kepuasan pelanggan.',
     },
     missions: [
       {
         no: '01',
         title: {
-          en: 'High-Quality Coal Production & Marketing',
-          id: 'Produksi & Pemasaran Batubara Berkualitas',
+          en: 'Reliable Coal & Energy Commodity Supply',
+          id: 'Pasokan Batubara & Komoditas Energi Andal',
         },
         summary: {
-          en: 'To produce and market high-quality coal products in accordance with customer requirements.',
-          id: 'Memproduksi dan memasarkan produk batubara berkualitas tinggi sesuai dengan spesifikasi kebutuhan pelanggan.',
+          en: 'To supply and trade quality-controlled multi-GAR coal and broader energy commodities aligned with client specifications.',
+          id: 'Menyediakan dan memperdagangkan batubara multi-GAR serta komoditas energi lainnya sesuai spesifikasi dan kebutuhan klien.',
         },
         details: {
           en: [
-            'Maintain tight coal seam selection, crushing, blending, and stockpile management across multi-GAR calorific ranges.',
-            'Deliver specification consistency verified by independent laboratory sampling and quality control procedures.',
+            'Deliver quality-verified thermal coal (multi-GAR) alongside flexible energy supply solutions for domestic utilities, manufacturing, and export buyers.',
+            'Maintain disciplined sampling, verification, and transparent commercial fulfillment across every contract.',
           ],
           id: [
-            'Menjaga ketepatan seleksi lapisan batubara, peremukan, blending, dan manajemen stockpile pada berbagai rentang nilai kalori (GAR).',
-            'Menjamin konsistensi spesifikasi yang terverifikasi melalui pengambilan sampel dan kontrol mutu laboratorium independen.',
+            'Menyediakan batubara termal multi-GAR yang terverifikasi mutunya serta solusi pasokan energi lainnya bagi industri dalam negeri maupun pembeli ekspor.',
+            'Menjaga ketepatan sampling, verifikasi mutu, dan pemenuhan kontrak secara transparan.',
           ],
         },
       },
       {
         no: '02',
         title: {
-          en: 'Efficient, Effective & Responsible Operations',
-          id: 'Operasional Efisien, Efektif & Bertanggung Jawab',
+          en: 'Certified PJK3 & Workplace Safety Excellence',
+          id: 'Layanan PJK3 & Keunggulan Keselamatan Kerja',
         },
         summary: {
-          en: 'To conduct mining operations efficiently, effectively, and responsibly.',
-          id: 'Menjalankan operasional pertambangan secara efisien, efektif, dan bertanggung jawab.',
+          en: 'To deliver professional PJK3 occupational health and safety services supporting compliant, zero-harm industrial environments.',
+          id: 'Menyelenggarakan layanan PJK3 profesional guna mewujudkan lingkungan kerja yang patuh regulasi dan bebas kecelakaan.',
         },
         details: {
           en: [
-            'Optimize fleet dispatch, pit haulage planning, and coal handling productivity across every shift.',
-            'Enforce full regulatory compliance and transparent Good Corporate Governance (GCG) across mining contractors and logistics partners.',
+            'Support client operations through technical K3 consultancy, safety risk assessments, equipment & workplace compliance inspections, and HSE governance.',
+            'Embed preventive safety culture across mining, industrial plants, logistics sites, and corporate offices.',
           ],
           id: [
-            'Mengoptimalkan penjadwalan armada berat, perencanaan jalan angkut pit, serta produktivitas penanganan batubara di setiap shift.',
-            'Menegakkan kepatuhan regulasi dan prinsip Tata Kelola Perusahaan yang Baik (GCG) pada seluruh mitra kontraktor dan logistik.',
+            'Mendukung operasional klien melalui konsultasi teknis K3, asesmen risiko keselamatan, pemeriksaan kepatuhan alat/lingkungan kerja, serta tata kelola K3LH.',
+            'Menanamkan budaya pencegahan kecelakaan di area tambang, pabrik industri, jalur logistik, maupun perkantoran.',
           ],
         },
       },
       {
         no: '03',
         title: {
-          en: 'Long-Term Professional Partnerships',
-          id: 'Kemitraan Jangka Panjang yang Profesional',
+          en: 'Integrated Security & Pest Control Protection',
+          id: 'Jasa Keamanan & Pengendalian Hama Terpadu',
         },
         summary: {
-          en: 'To build long-term partnerships based on professionalism and mutual trust.',
-          id: 'Membangun kemitraan jangka panjang berlandaskan profesionalisme dan saling percaya.',
+          en: 'To protect client assets, sites, and public health through disciplined security services and integrated pest control.',
+          id: 'Melindungi aset, lokasi proyek, dan higienitas fasilitas klien melalui jasa keamanan terlatih serta pest control terpadu.',
         },
         details: {
           en: [
-            'Provide responsive commercial communication, reliable delivery schedules, and transparent contract execution.',
-            'Collaborate closely with domestic power utilities, industrial buyers, international traders, and local communities.',
+            'Deploy trained, responsive security personnel for access control, site patrol, and critical industrial/corporate facility safeguarding.',
+            'Execute environmentally responsible pest management, vector control, and sanitation protocols for offices, camps, and warehouses.',
           ],
           id: [
-            'Menyediakan komunikasi komersial yang responsif, jadwal pengiriman yang andal, serta pelaksanaan kontrak yang transparan.',
-            'Berkolaborasi erat dengan utilitas ketenagalistrikan domestik, industri manufaktur, eksportir internasional, dan masyarakat sekitar.',
+            'Menempatkan personel jasa keamanan yang terlatih dan sigap untuk pengendalian akses, patroli area, serta pengamanan aset tambang maupun korporasi.',
+            'Melaksanakan pengendalian hama terpadu (pest control), pengendalian vektor, dan sanitasi ramah lingkungan bagi kantor, mess, maupun gudang.',
           ],
         },
       },
       {
         no: '04',
         title: {
-          en: 'Occupational Health, Safety & Environmental Protection',
-          id: 'Keselamatan Kerja & Perlindungan Lingkungan',
+          en: 'Workforce Wellness & Sustainable Partnerships',
+          id: 'Wellness Program & Kemitraan Berkelanjutan',
         },
         summary: {
-          en: 'To implement occupational health, safety, and environmental protection principles in all operational activities.',
-          id: 'Menerapkan prinsip kesehatan dan keselamatan kerja (K3) serta perlindungan lingkungan di seluruh aktivitas operasional.',
+          en: 'To elevate human performance through structured corporate wellness programs while building durable stakeholder trust.',
+          id: 'Meningkatkan produktivitas SDM melalui wellness program terstruktur serta membangun kemitraan jangka panjang yang saling percaya.',
         },
         details: {
           en: [
-            'Prioritize zero-harm pit operations through daily safety briefings, hazard monitoring, and certified operator standards.',
-            'Implement progressive land reclamation, water run-off management, and dust suppression to minimize environmental footprint.',
+            'Design preventive corporate wellness programs—combining occupational health screening, vitality initiatives, and ergonomic workplace habits.',
+            'Build long-term client relationships grounded in professionalism, transparency, and shared value.',
           ],
           id: [
-            'Mengutamakan operasi bebas kecelakaan melalui briefing keselamatan harian, pemantauan potensi bahaya, dan sertifikasi operator alat berat.',
-            'Menjalankan reklamasi lahan bertahap, pengelolaan air tambang, serta pengendalian debu untuk menekan dampak lingkungan.',
+            'Merancang program kesehatan kerja preventif (wellness program) yang memadukan pemantauan kebugaran, edukasi kesehatan, dan ketahanan mental-fisik karyawan.',
+            'Membangun relasi bisnis jangka panjang yang dilandasi profesionalisme, transparansi, dan nilai tambah bersama.',
           ],
         },
       },
@@ -288,156 +225,296 @@ export const defaultCmsContent = {
 
   operationsShowcase: [
     {
-      id: 'coal-mining-ops',
+      id: 'energy-trading',
       category: {
-        en: 'Core Business',
-        id: 'Bisnis Inti',
+        en: 'Energy Trading',
+        id: 'Perdagangan Energi',
       },
       title: {
-        en: 'Integrated Coal Mining Operations',
-        id: 'Operasional Pertambangan Terintegrasi',
+        en: 'Multi-GAR Coal & Broader Energy Trading',
+        id: 'Perdagangan Batubara Multi-GAR & Energi Lainnya',
       },
       desc: {
-        en: 'Systematic open-pit extraction, overburden management, and haulage operations engineered for steady production and operational safety.',
-        id: 'Ekstraksi tambang terbuka yang sistematis, pengelolaan lapisan penutup, dan pengangkutan terjadwal demi kelancaran produksi dan keselamatan kerja.',
+        en: 'Reliable sourcing, quality control, and supply of multi-GAR thermal coal alongside broader energy commodities for domestic and international markets.',
+        id: 'Pengadaan, kontrol mutu, dan perdagangan batubara termal multi-GAR serta komoditas energi lainnya untuk pasar domestik dan internasional.',
       },
       highlights: {
-        en: ['Structured pit sequencing', 'Heavy fleet availability', 'Strict HSE supervision'],
-        id: ['Perencanaan pit terstruktur', 'Kesiapan armada alat berat', 'Pengawasan K3 ketat'],
+        en: ['Multi-GAR coal & energy trading', 'Domestic & export fulfillment', 'Quality-controlled specifications'],
+        id: ['Batubara multi-GAR & energi lainnya', 'Pasokan domestik & ekspor', 'Spesifikasi mutu terkontrol'],
       },
       images: [
-        { src: '/assets/img/heavy-machinery-used-construction-industry-engineering.jpg', alt: 'Heavy haul trucks operating on open-pit coal mining benches' },
-        { src: '/assets/img/mining-4.jpg', alt: 'Excavator, haul truck, and dozer working on coal seam bench' },
-        { src: '/assets/img/mining-5.jpg', alt: 'Electric mining shovel loading haulage truck at mine face' },
+        { src: '/assets/img/dump-truck-pit-mine.jpg', alt: 'Heavy haulage supporting coal and energy commodity logistics' },
+        { src: '/assets/img/mining-2.jpg', alt: 'Coal loading operation into haul truck' },
+        { src: '/assets/img/mining-4.jpg', alt: 'Mining equipment operating on production bench' },
       ],
     },
     {
-      id: 'multi-gar-coal',
+      id: 'pjk3-services',
       category: {
-        en: 'Key Product',
-        id: 'Produk Utama',
+        en: 'PJK3 / OHS',
+        id: 'Layanan PJK3',
       },
       title: {
-        en: 'Multi-GAR Coal Grades',
-        id: 'Batubara Multi-GAR',
+        en: 'PJK3 Occupational Safety & Health Services',
+        id: 'Perusahaan Jasa Keselamatan & Kesehatan Kerja (PJK3)',
       },
       desc: {
-        en: 'Available across various calorific values (Gross As Received / GAR) with quality-controlled blending to meet diverse boiler and industrial specifications.',
-        id: 'Tersedia dalam beragam nilai kalori (Gross As Received / GAR) melalui proses kontrol kualitas terukur guna memenuhi spesifikasi boiler dan industri.',
+        en: 'Specialized K3/OHS compliance services, workplace safety inspections, technical audits, and safety management support for industrial and mining sites.',
+        id: 'Layanan kepatuhan K3, inspeksi keselamatan kerja, audit teknis, dan pendampingan sistem manajemen keselamatan untuk lokasi industri maupun tambang.',
       },
       highlights: {
-        en: ['Various GAR calorific tiers', 'Controlled moisture & ash', 'Consistent sizing & quality'],
-        id: ['Beragam rentang nilai kalori GAR', 'Kadar air & abu terkontrol', 'Ukuran & mutu konsisten'],
+        en: ['Regulatory K3 compliance', 'Hazard & risk assessment', 'Workplace safety audits'],
+        id: ['Kepatuhan regulasi K3', 'Asesmen risiko & bahaya', 'Audit keselamatan lingkungan kerja'],
       },
       images: [
-        { src: '/assets/img/mining-2.jpg', alt: 'Coal loading operation into high-capacity dump truck' },
-        { src: '/assets/img/mining-1.jpg', alt: 'Wheel loader handling coal material at pit face' },
-        { src: '/assets/img/mining-4.jpg', alt: 'Mining equipment preparing coal seams' },
+        { src: '/assets/img/portrait-engineers-work-hours-job-site.jpg', alt: 'Safety specialist overseeing industrial job site compliance' },
+        { src: '/assets/img/heavy-machinery-used-construction-industry-engineering.jpg', alt: 'Heavy industrial fleet under safety supervision' },
+        { src: '/assets/img/mining-1.jpg', alt: 'Loader operating in compliance with site safety standards' },
       ],
     },
     {
-      id: 'domestic-export',
+      id: 'security-pest',
       category: {
-        en: 'Market Reach',
-        id: 'Jangkauan Pasar',
+        en: 'Facility Protection',
+        id: 'Keamanan & Pest Control',
       },
       title: {
-        en: 'Domestic & International Export Supply',
-        id: 'Pasokan Domestik & Ekspor Internasional',
+        en: 'Security Services & Integrated Pest Control',
+        id: 'Jasa Keamanan & Pengendalian Hama Terpadu',
       },
       desc: {
-        en: 'Supplying reliable thermal coal volumes tailored for domestic industrial consumption as well as seaborne international export markets.',
-        id: 'Memasok batubara termal yang andal untuk kebutuhan konsumsi industri dalam negeri maupun pasar ekspor internasional melalui jalur laut.',
+        en: 'Disciplined corporate and site security guarding paired with integrated pest control to safeguard operational continuity, assets, and hygiene.',
+        id: 'Pengamanan lokasi kerja dan aset secara disiplin serta layanan pest control terpadu untuk menjaga kelancaran operasi dan higienitas fasilitas.',
       },
       highlights: {
-        en: ['Domestic industrial & utility supply', 'Export-grade fulfillment', 'Schedule & documentation reliability'],
-        id: ['Pasokan industri & pembangkit domestik', 'Pemenuhan standar ekspor', 'Ketepatan jadwal & dokumen'],
+        en: ['Trained site security personnel', 'Integrated pest & vector control', '24/7 facility protection mindset'],
+        id: ['Personel jasa keamanan terlatih', 'Pengendalian hama & vektor terpadu', 'Perlindungan fasilitas berkelanjutan'],
       },
       images: [
-        { src: '/assets/img/dump-truck-pit-mine.jpg', alt: 'Heavy haul truck transporting coal along open-pit mine haulage corridor' },
-        { src: '/assets/img/mining-3.jpg', alt: 'Haul trucks navigating mountain open-pit road network' },
-        { src: '/assets/img/mining-6.jpg', alt: 'Panoramic view of mining pit and haul road logistics' },
+        { src: '/assets/img/mining-5.jpg', alt: 'Protected industrial extraction zone and heavy asset perimeter' },
+        { src: '/assets/img/mining-3.jpg', alt: 'Secured open-pit logistics corridor at dusk' },
       ],
     },
     {
-      id: 'hse-sustainability',
+      id: 'wellness-sustainability',
       category: {
-        en: 'ESG & Safety',
-        id: 'K3 & Keberlanjutan',
+        en: 'Wellness & ESG',
+        id: 'Wellness & Keberlanjutan',
       },
       title: {
-        en: 'Safe & Environmentally Responsible Mining',
-        id: 'Pertambangan Aman & Berwawasan Lingkungan',
+        en: 'Corporate Wellness Programs & Sustainability',
+        id: 'Wellness Program & Keberlanjutan Operasional',
       },
       desc: {
-        en: 'Prioritizing occupational health and safety (OHS), environmental impact mitigation, and value creation for surrounding stakeholders.',
-        id: 'Mengedepankan kesehatan dan keselamatan kerja (K3), minimalisasi dampak lingkungan, serta penciptaan nilai bagi pemangku kepentingan.',
+        en: 'Comprehensive employee wellness programs promoting workforce vitality alongside environmentally responsible industrial operations.',
+        id: 'Program kesehatan dan kebugaran tenaga kerja (wellness program) yang mendukung produktivitas SDM bersama praktik operasional ramah lingkungan.',
       },
       highlights: {
-        en: ['Environmental monitoring', 'Occupational health & safety', 'Good Corporate Governance (GCG)'],
-        id: ['Pemantauan dampak lingkungan', 'Keselamatan & kesehatan kerja', 'Tata Kelola Perusahaan (GCG)'],
+        en: ['Preventive employee wellness', 'Fit-to-work workforce culture', 'Environmental stewardship'],
+        id: ['Program kesehatan kerja preventif', 'Budaya kerja bugar & produktif', 'Pengelolaan lingkungan bertanggung jawab'],
       },
       images: [
-        { src: '/assets/img/portrait-engineers-work-hours-job-site.jpg', alt: 'Mining engineer overseeing safe pit operations at sunset' },
-        { src: '/assets/img/mining-6.jpg', alt: 'Reclaimed benches and structured haul corridors at sunset' },
-        { src: '/assets/img/mining-3.jpg', alt: 'Environmental slope benching across mining site' },
+        { src: '/assets/img/mining-6.jpg', alt: 'Panoramic view of orderly operations and rehabilitated benches' },
+        { src: '/assets/img/portrait-engineers-work-hours-job-site.jpg', alt: 'Healthy, safety-equipped workforce overseeing operations' },
       ],
     },
   ],
 
-  multiGarSpecs: [
+  // 5-Tab Service Portfolio Explorer on Company Profile Page
+  servicePortfolio: [
     {
-      id: 'low-gar',
-      code: 'GAR-L',
+      id: 'coal-energy-trading',
+      code: '01 · ENERGY',
       title: {
-        en: 'Low-to-Mid Calorific Coal (3,400 – 4,200 kcal/kg GAR)',
-        id: 'Batubara Kalori Rendah–Menengah (3.400 – 4.200 kcal/kg GAR)',
+        en: 'Coal & Broader Energy Commodity Trading',
+        id: 'Perdagangan Batubara & Energi Lainnya',
       },
       summary: {
-        en: 'Cost-efficient thermal fuel suited for compatible industrial boilers, cement kilns, and domestic power generation plants designed for lower-rank coal.',
-        id: 'Bahan bakar termal ekonomis untuk boiler industri yang kompatibel, pabrik semen, serta pembangkit listrik domestik berdesain batubara kalori rendah.',
+        en: 'End-to-end production sourcing, blending, and commercial trading of multi-GAR thermal coal and complementary energy commodities for domestic utilities, industrial boilers, and international export markets.',
+        id: 'Pengadaan, pengendalian mutu, dan perdagangan batubara termal multi-GAR serta komoditas energi lainnya untuk pembangkit listrik, boiler industri domestik, maupun pasar ekspor internasional.',
       },
       specs: [
-        { label: { en: 'Calorific Value Basis', id: 'Basis Nilai Kalori' }, value: 'Gross As Received (GAR)' },
-        { label: { en: 'Target Applications', id: 'Aplikasi Utama' }, value: { en: 'Domestic Utilities, Cement & General Boilers', id: 'Pembangkit Domestik, Semen & Boiler Industri' } },
-        { label: { en: 'Quality Verification', id: 'Verifikasi Mutu' }, value: { en: 'Pre-shipment sampling & Certificate of Analysis (COA)', id: 'Sampling pra-pengapalan & Certificate of Analysis (COA)' } },
-        { label: { en: 'Supply Mode', id: 'Skema Pasokan' }, value: { en: 'Barge / Vessel Bulk', id: 'Tongkang / Kapal Curah' } },
+        {
+          label: { en: 'Commodity Coverage', id: 'Cakupan Komoditas' },
+          value: {
+            en: 'Multi-GAR Coal (Low, Mid, High Calorific) & Broader Energy Supply',
+            id: 'Batubara Multi-GAR (Kalori Rendah–Tinggi) & Pasokan Energi Lainnya',
+          },
+        },
+        {
+          label: { en: 'Market Reach', id: 'Jangkauan Pasar' },
+          value: {
+            en: 'Domestic Industrial / DMO & International Export Contracts',
+            id: 'Pasar Domestik / Industri & Kontrak Ekspor Internasional',
+          },
+        },
+        {
+          label: { en: 'Quality Verification', id: 'Verifikasi Mutu' },
+          value: {
+            en: 'Pre-shipment sampling, COA & contract specification compliance',
+            id: 'Sampling pra-pengapalan, COA & kesesuaian parameter kontrak',
+          },
+        },
+        {
+          label: { en: 'Commercial Desk', id: 'Kontak Komersial' },
+          value: 'marketing.prod@petroshield.id',
+        },
       ],
     },
     {
-      id: 'mid-gar',
-      code: 'GAR-M',
+      id: 'pjk3-services',
+      code: '02 · PJK3',
       title: {
-        en: 'Medium Calorific Coal (4,200 – 5,000 kcal/kg GAR)',
-        id: 'Batubara Kalori Menengah (4.200 – 5.000 kcal/kg GAR)',
+        en: 'PJK3 — Occupational Health & Safety Services',
+        id: 'PJK3 — Perusahaan Jasa Keselamatan & Kesehatan Kerja',
       },
       summary: {
-        en: 'Balanced thermal efficiency and competitive landed cost for regional power plants, captive industrial boilers, and export buyers.',
-        id: 'Keseimbangan efisiensi termal dan biaya pengiriman yang kompetitif bagi pembangkit listrik regional, boiler industri, dan pembeli ekspor.',
+        en: 'Professional occupational health and safety (K3) services enabling mining operations, factories, construction projects, and corporate buildings to meet statutory safety standards and reduce operational risk.',
+        id: 'Layanan jasa keselamatan dan kesehatan kerja (PJK3) profesional untuk mendukung perusahaan tambang, pabrik, proyek konstruksi, maupun perkantoran memenuhi standar regulasi K3 dan menekan risiko operasional.',
       },
       specs: [
-        { label: { en: 'Calorific Value Basis', id: 'Basis Nilai Kalori' }, value: 'Gross As Received (GAR)' },
-        { label: { en: 'Target Applications', id: 'Aplikasi Utama' }, value: { en: 'Utility Power Plants, Manufacturing & Export Blend', id: 'Pembangkit Listrik, Manufaktur & Ekspor' } },
-        { label: { en: 'Quality Verification', id: 'Verifikasi Mutu' }, value: { en: 'Batch-controlled stockpile blending & independent lab testing', id: 'Blending stockpile terkontrol & uji lab independen' } },
-        { label: { en: 'Supply Mode', id: 'Skema Pasokan' }, value: { en: 'Domestic DMO & FOB/CIF Export Contracts', id: 'Pasokan Domestik & Kontrak Ekspor FOB/CIF' } },
+        {
+          label: { en: 'Core Scope', id: 'Ruang Lingkup' },
+          value: {
+            en: 'K3 Technical Consultancy, Workplace Safety Inspections & HSE Audits',
+            id: 'Konsultasi Teknis K3, Inspeksi Keselamatan Kerja & Audit K3LH',
+          },
+        },
+        {
+          label: { en: 'Target Sectors', id: 'Sektor Klien' },
+          value: {
+            en: 'Mining, Energy, Manufacturing, Construction & Commercial Buildings',
+            id: 'Pertambangan, Energi, Manufaktur, Konstruksi & Gedung Komersial',
+          },
+        },
+        {
+          label: { en: 'Operational Objective', id: 'Tujuan Operasional' },
+          value: {
+            en: 'Zero-accident culture, statutory compliance & proactive hazard mitigation',
+            id: 'Budaya zero-accident, kepatuhan regulasi K3 & mitigasi bahaya proaktif',
+          },
+        },
+        {
+          label: { en: 'Service Inquiry', id: 'Permintaan Layanan' },
+          value: 'marketing.prod@petroshield.id',
+        },
       ],
     },
     {
-      id: 'high-gar',
-      code: 'GAR-H',
+      id: 'pest-control',
+      code: '03 · PEST',
       title: {
-        en: 'Higher Calorific Coal (5,000+ kcal/kg GAR)',
-        id: 'Batubara Kalori Tinggi (5.000+ kcal/kg GAR)',
+        en: 'Integrated Pest Control & Facility Hygiene',
+        id: 'Pest Control & Pengendalian Hama Terpadu',
       },
       summary: {
-        en: 'High energy density thermal coal engineered for demanding export specifications, high-efficiency boilers, and metallurgical thermal processes.',
-        id: 'Batubara termal berdensitas energi tinggi untuk standar ekspor ketat, boiler efisiensi tinggi, dan kebutuhan proses termal industri.',
+        en: 'Systematic, safe, and environmentally conscious pest management protecting industrial warehouses, mining camps, offices, and commercial premises from structural damage and vector-borne health risks.',
+        id: 'Layanan pengendalian hama terpadu yang sistematis, aman, dan berwawasan lingkungan untuk melindungi gudang industri, area camp tambang, kantor, serta fasilitas komersial dari risiko hama dan vektor penyakit.',
       },
       specs: [
-        { label: { en: 'Calorific Value Basis', id: 'Basis Nilai Kalori' }, value: 'Gross As Received (GAR)' },
-        { label: { en: 'Target Applications', id: 'Aplikasi Utama' }, value: { en: 'Export Power Generation, Smelters & High-Efficiency Steam', id: 'Pembangkit Ekspor, Smelter & Uap Efisiensi Tinggi' } },
-        { label: { en: 'Quality Verification', id: 'Verifikasi Mutu' }, value: { en: 'Strict quality control & contract-specific parameter tolerances', id: 'Kontrol mutu ketat sesuai toleransi parameter kontrak' } },
-        { label: { en: 'Inquiry Note', id: 'Catatan Penawaran' }, value: { en: 'Exact parameters provided per commercial quotation at marketing.prod@petroshield.id', id: 'Parameter teknis rinci disediakan per penawaran resmi melalui marketing.prod@petroshield.id' } },
+        {
+          label: { en: 'Treatment Methods', id: 'Metode Penanganan' },
+          value: {
+            en: 'Integrated Pest Management (IPM), Vector Control & Termite/Rodent Prevention',
+            id: 'Integrated Pest Management (IPM), Pengendalian Vektor, Rayap & Rodent',
+          },
+        },
+        {
+          label: { en: 'Facility Types', id: 'Jenis Fasilitas' },
+          value: {
+            en: 'Industrial Plants, Mining Camps, Logistics Warehouses & Corporate Offices',
+            id: 'Pabrik Industri, Camp Tambang, Gudang Logistik & Gedung Perkantoran',
+          },
+        },
+        {
+          label: { en: 'Safety Standard', id: 'Standar Keamanan' },
+          value: {
+            en: 'Controlled application protocols minimizing impact on occupants & environment',
+            id: 'Protokol aplikasi terkontrol yang aman bagi penghuni dan lingkungan sekitar',
+          },
+        },
+        {
+          label: { en: 'Service Inquiry', id: 'Permintaan Layanan' },
+          value: 'marketing.prod@petroshield.id',
+        },
+      ],
+    },
+    {
+      id: 'security-services',
+      code: '04 · SECURITY',
+      title: {
+        en: 'Industrial & Corporate Security Services',
+        id: 'Jasa Keamanan Industri & Korporasi',
+      },
+      summary: {
+        en: 'Dedicated physical security personnel and structured site protection programs engineered to safeguard critical energy infrastructure, mining perimeters, commercial offices, and logistics corridors.',
+        id: 'Penyediaan personel pengamanan terlatih dan sistem proteksi lokasi kerja untuk menjaga infrastruktur energi, area operasional tambang, perkantoran korporasi, serta jalur logistik.',
+      },
+      specs: [
+        {
+          label: { en: 'Core Capabilities', id: 'Kapabilitas Utama' },
+          value: {
+            en: 'Access Control, Perimeter Patrol, Asset Protection & Emergency Response',
+            id: 'Pengendalian Akses, Patroli Perimeter, Proteksi Aset & Tanggap Darurat',
+          },
+        },
+        {
+          label: { en: 'Deployment Sites', id: 'Lokasi Penugasan' },
+          value: {
+            en: 'Mining Sites, Energy Terminals, Warehouses & Corporate Headquarters',
+            id: 'Lokasi Tambang, Terminal Energi, Gudang & Kantor Pusat Perusahaan',
+          },
+        },
+        {
+          label: { en: 'Personnel Readiness', id: 'Kesiapan Personel' },
+          value: {
+            en: 'Disciplined SOP adherence, incident reporting & HSE-aligned site conduct',
+            id: 'Kepatuhan SOP ketat, pelaporan insiden terstruktur & disiplin K3 lapangan',
+          },
+        },
+        {
+          label: { en: 'Service Inquiry', id: 'Permintaan Layanan' },
+          value: 'marketing.prod@petroshield.id',
+        },
+      ],
+    },
+    {
+      id: 'wellness-program',
+      code: '05 · WELLNESS',
+      title: {
+        en: 'Corporate & Workforce Wellness Program',
+        id: 'Corporate & Workforce Wellness Program',
+      },
+      summary: {
+        en: 'Holistic workplace wellness programs tailored to boost workforce vitality, reduce fatigue-related operational incidents, and support sustainable long-term employee health across corporate and field teams.',
+        id: 'Program kesehatan kerja holistik (wellness program) yang dirancang untuk menjaga kebugaran tenaga kerja, menekan risiko insiden akibat kelelahan, serta mendukung kesehatan karyawan jangka panjang baik di kantor maupun lapangan.',
+      },
+      specs: [
+        {
+          label: { en: 'Program Pillars', id: 'Pilar Program' },
+          value: {
+            en: 'Preventive Health Screening, Fitness Coaching, Ergonomics & Fatigue Management',
+            id: 'Skrining Kesehatan Preventif, Edukasi Kebugaran, Ergonomi & Manajemen Kelelahan',
+          },
+        },
+        {
+          label: { en: 'Target Participants', id: 'Sasaran Program' },
+          value: {
+            en: 'Corporate Employees, Shift Field Crews & Heavy Industry Teams',
+            id: 'Karyawan Korporasi, Tim Shift Lapangan & Tenaga Kerja Industri Berat',
+          },
+        },
+        {
+          label: { en: 'Measurable Value', id: 'Manfaat Terukur' },
+          value: {
+            en: 'Higher workplace morale, improved fit-to-work readiness & reduced absenteeism',
+            id: 'Peningkatan kesiapan fit-to-work, produktivitas tim & penurunan absensi sakit',
+          },
+        },
+        {
+          label: { en: 'Program Inquiry', id: 'Konsultasi Program' },
+          value: 'marketing.prod@petroshield.id',
+        },
       ],
     },
   ],
@@ -446,45 +523,45 @@ export const defaultCmsContent = {
     {
       no: '01',
       title: {
-        en: 'Responsible and sustainable mining practices',
-        id: 'Praktik pertambangan yang bertanggung jawab dan berkelanjutan',
+        en: 'Responsible energy & operational practices',
+        id: 'Praktik energi dan operasional yang bertanggung jawab',
       },
       desc: {
-        en: 'Operating within statutory mining regulations while ensuring long-term resource stewardship.',
-        id: 'Beroperasi sesuai peraturan pertambangan yang berlaku dengan pengelolaan sumber daya jangka panjang.',
+        en: 'Executing energy trading and industrial support services within full statutory and industry standards.',
+        id: 'Menjalankan perdagangan energi dan layanan industri terpadu sesuai standar hukum dan tata kelola yang berlaku.',
       },
     },
     {
       no: '02',
       title: {
-        en: 'Minimizing environmental impact',
-        id: 'Meminimalkan dampak lingkungan',
+        en: 'Minimizing environmental & hygiene risks',
+        id: 'Meminimalkan dampak lingkungan & risiko higienitas',
       },
       desc: {
-        en: 'Systematic drainage control, dust suppression, and progressive rehabilitation throughout mine life.',
-        id: 'Pengendalian drainase sistematis, mitigasi debu, dan reklamasi bertahap di seluruh siklus tambang.',
+        en: 'Applying sustainable resource stewardship alongside safe, eco-conscious pest and facility management.',
+        id: 'Menerapkan pengelolaan sumber daya berkelanjutan serta pengendalian hama dan fasilitas yang aman bagi lingkungan.',
       },
     },
     {
       no: '03',
       title: {
-        en: 'Prioritizing occupational health and safety',
-        id: 'Mengutamakan kesehatan dan keselamatan kerja',
+        en: 'Prioritizing occupational health, safety & security',
+        id: 'Mengutamakan K3, keamanan, dan kesehatan kerja',
       },
       desc: {
-        en: 'Embedding proactive hazard prevention, safety training, and safe equipment procedures across all teams.',
-        id: 'Menerapkan pencegahan bahaya proaktif, pelatihan keselamatan, dan prosedur alat berat yang aman bagi seluruh tim.',
+        en: 'Integrating PJK3 safety rigor, vigilant site security, and proactive employee wellness programs.',
+        id: 'Memadukan standar keselamatan PJK3, pengamanan aset yang sigap, serta wellness program untuk kebugaran pekerja.',
       },
     },
     {
       no: '04',
       title: {
-        en: 'Creating added value for all stakeholders',
-        id: 'Menciptakan nilai tambah bagi seluruh pemangku kepentingan',
+        en: 'Creating added value across disciplines',
+        id: 'Menciptakan nilai tambah lintas disiplin',
       },
       desc: {
-        en: 'Delivering commercial reliability for buyers, career growth for talent, and positive impact for communities.',
-        id: 'Menghadirkan keandalan pasokan bagi pembeli, pengembangan karier bagi talenta, dan dampak positif bagi masyarakat.',
+        en: 'Providing clients with a single reliable partner spanning energy supply, safety, security, and wellness.',
+        id: 'Memberikan satu mitra tepercaya bagi klien mulai dari pasokan energi, K3, keamanan, hingga kesejahteraan tim.',
       },
     },
   ],
@@ -493,112 +570,112 @@ export const defaultCmsContent = {
     {
       no: '01',
       title: {
-        en: 'Reliable coal supply',
-        id: 'Pasokan batubara yang andal',
+        en: 'Reliable coal & energy trading',
+        id: 'Perdagangan batubara & energi yang andal',
       },
       desc: {
-        en: 'Multi-GAR coal for domestic and international markets, consistent and quality-controlled.',
-        id: 'Batubara multi-GAR untuk pasar domestik maupun internasional dengan mutu konsisten dan terkontrol.',
+        en: 'Multi-GAR coal and complementary energy commodities for domestic and international markets, quality-controlled.',
+        id: 'Batubara multi-GAR serta energi lainnya untuk pasar domestik dan internasional dengan mutu konsisten dan terkontrol.',
       },
     },
     {
       no: '02',
       title: {
-        en: 'Safe, responsible operations',
-        id: 'Operasional aman dan bertanggung jawab',
+        en: 'Integrated PJK3, security & facility protection',
+        id: 'Layanan PJK3, keamanan & pest control terpadu',
       },
       desc: {
-        en: 'Occupational health, safety and environmental protection principles in all operational activities.',
-        id: 'Penerapan prinsip keselamatan kerja, kesehatan, dan perlindungan lingkungan di setiap aktivitas operasi.',
+        en: 'Certified safety compliance, disciplined security guarding, and integrated pest control protecting every operational zone.',
+        id: 'Kepatuhan K3 bersertifikasi, jasa keamanan terlatih, dan pest control terpadu yang menjaga setiap area operasional.',
       },
     },
     {
       no: '03',
       title: {
-        en: 'Long-term partnerships',
-        id: 'Kemitraan jangka panjang',
+        en: 'Human-centric wellness & long-term trust',
+        id: 'Wellness program & kemitraan jangka panjang',
       },
       desc: {
-        en: 'Built on professionalism and mutual trust with customers and stakeholders.',
-        id: 'Dibangun atas dasar profesionalisme dan kepercayaan bersama dengan pelanggan serta pemangku kepentingan.',
+        en: 'Workforce wellness initiatives and professional client relationships built on mutual trust and accountability.',
+        id: 'Inisiatif wellness program bagi SDM dan hubungan kemitraan profesional berlandaskan kepercayaan bersama.',
       },
     },
   ],
 
   history: {
     intro: {
-      en: 'PT Petroshield Global Nusantara was established to bridge Indonesia’s rich coal resources with dependable domestic and international energy supply chains through disciplined governance and operational integrity.',
-      id: 'PT Petroshield Global Nusantara didirikan untuk menjembatani potensi sumber daya batubara Indonesia dengan rantai pasok energi domestik dan internasional yang tepercaya melalui tata kelola yang disiplin dan integritas operasional.',
+      en: 'PT Petroshield Global Nusantara grew from a strong foundation in coal mining and energy logistics into a versatile multi-disciplinary partner—combining energy commodity trading with PJK3 safety, pest control, security services, and corporate wellness.',
+      id: 'PT Petroshield Global Nusantara berkembang dari fondasi kuat di industri pertambangan batubara menjadi mitra multidisiplin yang memadukan perdagangan energi lainnya dengan layanan PJK3, pest control, jasa keamanan, dan wellness program.',
     },
     milestones: [
       {
         period: { en: 'Foundation Phase', id: 'Fase Pendirian' },
         title: {
-          en: 'Corporate Establishment & Governance Framework',
-          id: 'Pendirian Perusahaan & Kerangka Tata Kelola',
+          en: 'Corporate Establishment & Coal Supply Foundation',
+          id: 'Pendirian Perusahaan & Fondasi Pasokan Batubara',
         },
         desc: {
-          en: 'Establishment of PT Petroshield Global Nusantara with a foundational commitment to Good Corporate Governance (GCG) and full regulatory compliance in Indonesia’s energy sector.',
-          id: 'Pendirian PT Petroshield Global Nusantara dengan komitmen dasar pada Tata Kelola Perusahaan yang Baik (GCG) serta kepatuhan penuh terhadap regulasi sektor energi Indonesia.',
+          en: 'Established PT Petroshield Global Nusantara with a commitment to Good Corporate Governance (GCG), regulatory compliance, and dependable multi-GAR coal operations.',
+          id: 'Pendirian PT Petroshield Global Nusantara dengan komitmen Tata Kelola Perusahaan yang Baik (GCG), kepatuhan hukum, serta operasional batubara multi-GAR.',
         },
       },
       {
-        period: { en: 'Operational Development', id: 'Pengembangan Operasional' },
+        period: { en: 'Energy Expansion', id: 'Ekspansi Energi' },
         title: {
-          en: 'Multi-GAR Production & Quality Control Standards',
-          id: 'Produksi Multi-GAR & Standar Kontrol Kualitas',
+          en: 'Broadening into Integrated Energy Commodity Trading',
+          id: 'Pengembangan Perdagangan Energi Lainnya',
         },
         desc: {
-          en: 'Structuring mining operations, heavy equipment workflows, and quality verification protocols to deliver consistent calorific coal grades tailored to industrial requirements.',
-          id: 'Penataan operasional tambang, alur kerja alat berat, dan protokol verifikasi kualitas guna menghasilkan berbagai tingkatan kalori batubara sesuai kebutuhan industri.',
+          en: 'Expanded commercial capabilities beyond coal to encompass broader energy trading and tailored supply solutions for domestic industrial consumers and international markets.',
+          id: 'Memperluas kapasitas komersial tidak hanya batubara, melainkan juga perdagangan energi lainnya guna menjawab kebutuhan industri domestik maupun global.',
         },
       },
       {
-        period: { en: 'HSE Integration', id: 'Integrasi K3 & Lingkungan' },
+        period: { en: 'Multi-Disciplinary Services', id: 'Layanan Multidisiplin' },
         title: {
-          en: 'Safety-First & Environmental Stewardship Program',
-          id: 'Program Prioritas Keselamatan & Pengelolaan Lingkungan',
+          en: 'Launch of PJK3, Security & Pest Control Divisions',
+          id: 'Pengembangan Divisi PJK3, Jasa Keamanan & Pest Control',
         },
         desc: {
-          en: 'Embedding occupational health, safety (OHS), and environmental impact minimization principles into daily pit, hauling, and stockpile activities.',
-          id: 'Mengintegrasikan prinsip kesehatan dan keselamatan kerja (K3) serta minimalisasi dampak lingkungan ke dalam aktivitas harian di pit, hauling, dan stockpile.',
+          en: 'Built dedicated professional service units covering PJK3 occupational health & safety compliance, physical security services, and integrated pest management for industrial & corporate facilities.',
+          id: 'Membentuk unit layanan profesional di bidang PJK3, jasa keamanan aset dan lokasi proyek, serta pest control terpadu untuk fasilitas industri maupun perkantoran.',
         },
       },
       {
         period: { en: 'Present & Future', id: 'Saat Ini & Masa Depan' },
         title: {
-          en: 'Expanding Domestic & International Partnerships',
-          id: 'Memperluas Kemitraan Domestik & Internasional',
+          en: 'Corporate Wellness Programs & End-to-End Partnerships',
+          id: 'Wellness Program & Kemitraan Terpadu Jangka Panjang',
         },
         desc: {
-          en: 'Scaling long-term supply partnerships with power generators, industrial manufacturers, and export buyers while investing in local engineering and operations talent.',
-          id: 'Memperluas kemitraan pasokan jangka panjang dengan pembangkit listrik, industri manufaktur, dan pembeli ekspor sambil mengembangkan talenta teknik dan operasional lokal.',
+          en: 'Integrating corporate wellness programs alongside energy supply and facility protection to deliver resilient operations, healthy workforces, and sustainable partner value.',
+          id: 'Mengintegrasikan wellness program karyawan bersama pasokan energi dan perlindungan fasilitas untuk menciptakan operasional tangguh dan nilai berkelanjutan.',
         },
       },
     ],
     achievements: [
       {
-        metric: 'Multi-GAR',
-        label: { en: 'Calorific Spectrum', id: 'Spektrum Nilai Kalori' },
+        metric: '5 Pillars',
+        label: { en: 'Multi-Disciplinary Scope', id: 'Cakupan Lintas Disiplin' },
         desc: {
-          en: 'Flexible coal blending and grading across multiple GAR specifications.',
-          id: 'Fleksibilitas blending dan pemilahan mutu pada berbagai spesifikasi GAR.',
+          en: 'Energy Trading, PJK3, Pest Control, Security Services, and Corporate Wellness under one roof.',
+          id: 'Perdagangan Energi, PJK3, Pest Control, Jasa Keamanan, dan Wellness Program dalam satu atap.',
         },
       },
       {
         metric: '2 Markets',
         label: { en: 'Domestic & Export Reach', id: 'Jangkauan Domestik & Ekspor' },
         desc: {
-          en: 'Structured commercial readiness for both Indonesian industrial users and global buyers.',
-          id: 'Kesiapan komersial terstruktur untuk industri dalam negeri maupun pembeli global.',
+          en: 'Commercial readiness across Indonesian energy & corporate clients as well as international buyers.',
+          id: 'Kesiapan layanan dan komersial untuk industri nasional maupun mitra internasional.',
         },
       },
       {
         metric: '100% GCG',
-        label: { en: 'Compliance Commitment', id: 'Komitmen Kepatuhan' },
+        label: { en: 'Compliance & Safety Rigor', id: 'Kepatuhan & Standar K3' },
         desc: {
-          en: 'Guided by Good Corporate Governance, regulatory compliance, and transparent reporting.',
-          id: 'Berpedoman pada Tata Kelola Perusahaan yang Baik, kepatuhan hukum, dan pelaporan transparan.',
+          en: 'Guided by Good Corporate Governance, statutory PJK3 safety ethics, and transparent delivery.',
+          id: 'Berpedoman pada prinsip GCG, etika keselamatan PJK3, dan keandalan eksekusi kontrak.',
         },
       },
     ],
@@ -606,277 +683,42 @@ export const defaultCmsContent = {
 
   governance: {
     intro: {
-      en: 'PT Petroshield Global Nusantara is managed by a competent and experienced leadership team committed to Good Corporate Governance (GCG) principles and full compliance with applicable laws and regulations.',
-      id: 'PT Petroshield Global Nusantara dikelola oleh tim manajemen yang kompeten dan berpengalaman serta berkomitmen penuh pada prinsip Good Corporate Governance (GCG) dan kepatuhan peraturan perundang-undangan.',
+      en: 'PT Petroshield Global Nusantara is managed by a competent, multi-disciplinary leadership team committed to Good Corporate Governance (GCG) principles and full compliance across energy trading, safety, security, and wellness regulations.',
+      id: 'PT Petroshield Global Nusantara dikelola oleh tim manajemen multidisiplin yang kompeten dan berkomitmen penuh pada prinsip Good Corporate Governance (GCG) serta kepatuhan hukum di seluruh lini usaha.',
     },
     gcgText: {
-      en: 'Management is committed to implementing Good Corporate Governance (GCG) principles—Transparency, Accountability, Responsibility, Independency, and Fairness—across every mining, commercial, and administrative decision.',
-      id: 'Manajemen berkomitmen menerapkan prinsip Good Corporate Governance (GCG)—Transparansi, Akuntabilitas, Responsibilitas, Independensi, dan Kewajaran—dalam setiap keputusan operasional, komersial, maupun administratif.',
+      en: 'Management is committed to implementing Good Corporate Governance (GCG) principles—Transparency, Accountability, Responsibility, Independency, and Fairness—across every energy trade, PJK3 safety engagement, security operation, pest management contract, and wellness initiative.',
+      id: 'Manajemen berkomitmen menerapkan prinsip Good Corporate Governance (GCG)—Transparansi, Akuntabilitas, Responsibilitas, Independensi, dan Kewajaran—dalam setiap transaksi energi, layanan PJK3, jasa keamanan, pest control, dan wellness program.',
     },
-    leadership: [
-      {
-        id: 'dir-1',
-        name: '[To be confirmed — President Director]',
-        role: { en: 'President Director', id: 'Direktur Utama' },
-        initials: 'PD',
-        bio: {
-          en: 'Leads corporate strategy, GCG oversight, and institutional energy partnerships. (Editable via Admin Dashboard)',
-          id: 'Memimpin strategi korporasi, pengawasan GCG, dan kemitraan strategis industri energi. (Dapat diperbarui via Admin Dashboard)',
-        },
-      },
-      {
-        id: 'dir-2',
-        name: '[To be confirmed — Operations Director]',
-        role: { en: 'Director of Mining Operations & HSE', id: 'Direktur Operasional Tambang & K3' },
-        initials: 'OD',
-        bio: {
-          en: 'Oversees pit engineering, fleet productivity, quality control, and occupational safety compliance.',
-          id: 'Mengawasi teknik penambangan, produktivitas armada, kontrol mutu, serta kepatuhan keselamatan kerja.',
-        },
-      },
-      {
-        id: 'dir-3',
-        name: '[To be confirmed — Commercial Lead]',
-        role: { en: 'Head of Marketing & Export Supply', id: 'Kepala Pemasaran & Pasokan Ekspor' },
-        initials: 'CM',
-        bio: {
-          en: 'Directs domestic DMO contracts, export market inquiries, and multi-GAR buyer coordination via marketing.prod@petroshield.id.',
-          id: 'Mengelola kontrak pasokan domestik, penawaran ekspor, serta koordinasi pembeli multi-GAR melalui marketing.prod@petroshield.id.',
-        },
-      },
-    ],
     gcgPillars: [
       {
-        title: { en: 'Regulatory & Mining Compliance', id: 'Kepatuhan Regulasi Pertambangan' },
+        title: { en: 'Energy & Trade Compliance', id: 'Kepatuhan Regulasi Energi & Perdagangan' },
         desc: {
-          en: 'Strict adherence to Indonesian mining laws, environmental permits, royalty obligations, and trade documentation.',
-          id: 'Kepatuhan penuh terhadap regulasi pertambangan Indonesia, izin lingkungan, kewajiban negara, dan dokumen perdagangan.',
+          en: 'Strict adherence to Indonesian mining and energy trading regulations, permits, quality testing, and commercial documentation.',
+          id: 'Kepatuhan penuh terhadap regulasi pertambangan dan perdagangan energi, perizinan, uji mutu, dan dokumen komersial.',
         },
       },
       {
-        title: { en: 'Quality & Contract Integrity', id: 'Integritas Mutu & Kontrak' },
+        title: { en: 'PJK3 Safety & Service Standards', id: 'Standar Keselamatan PJK3 & Layanan' },
         desc: {
-          en: 'Honest specification disclosure, verifiable sampling standards, and reliable delivery execution.',
-          id: 'Keterbukaan spesifikasi yang jujur, standar sampling terverifikasi, dan eksekusi pengiriman yang tepat waktu.',
+          en: 'Delivering PJK3 safety engineering, security protocols, pest control, and wellness services aligned with statutory standards.',
+          id: 'Penyelenggaraan layanan PJK3, protokol jasa keamanan, pest control, dan wellness program sesuai standar regulasi.',
         },
       },
       {
-        title: { en: 'Safety & Environmental Accountability', id: 'Akuntabilitas K3 & Lingkungan' },
+        title: { en: 'Environmental & Facility Stewardship', id: 'Pengelolaan Lingkungan & Fasilitas' },
         desc: {
-          en: 'Board-level oversight of occupational health metrics, safety audits, and post-mining reclamation plans.',
-          id: 'Pengawasan tingkat manajemen atas metrik K3, audit keselamatan berkala, dan rencana reklamasi pascatambang.',
+          en: 'Continuous oversight of environmental impact mitigation, safe chemical handling in pest control, and sustainable site practices.',
+          id: 'Pengawasan berkelanjutan atas mitigasi dampak lingkungan, aplikasi aman pest control, dan praktik operasional ramah lingkungan.',
         },
       },
       {
-        title: { en: 'Ethical Procurement & Partnerships', id: 'Pengadaan & Kemitraan Beretika' },
+        title: { en: 'Ethical Partnerships & Workforce Care', id: 'Kemitraan Beretika & Kesejahteraan SDM' },
         desc: {
-          en: 'Fair, transparent collaboration with heavy equipment contractors, logistics operators, and local communities.',
-          id: 'Kolaborasi yang adil dan transparan bersama kontraktor alat berat, mitra logistik, dan masyarakat lokal.',
+          en: 'Transparent collaboration with clients and suppliers while investing in workforce health through structured wellness programs.',
+          id: 'Kolaborasi transparan bersama klien dan mitra serta perhatian nyata pada kesehatan pekerja melalui wellness program.',
         },
       },
     ],
   },
 };
-
-export const defaultJobs = [
-  {
-    id: 'job-mine-ops-supv',
-    title: {
-      en: 'Mine Operations Supervisor',
-      id: 'Supervisor Operasional Tambang',
-    },
-    department: {
-      en: 'Mining Operations',
-      id: 'Operasional Tambang',
-    },
-    location: {
-      en: 'Mining Site (Indonesia)',
-      id: 'Lokasi Tambang (Indonesia)',
-    },
-    type: {
-      en: 'Full-Time · On-Site',
-      id: 'Penuh Waktu · Di Lokasi Tambang',
-    },
-    experience: '3–5 Years',
-    postedDate: '2026-11-15',
-    isActive: true,
-    summary: {
-      en: 'Coordinate daily pit excavation, coal getting, overburden haulage, and heavy equipment productivity in full compliance with K3/OHS mining standards.',
-      id: 'Mengkoordinasikan aktivitas penggalian pit harian, pengambilan batubara, pengangkutan overburden, dan produktivitas alat berat sesuai standar K3 pertambangan.',
-    },
-    responsibilities: {
-      en: [
-        'Supervise shift teams, excavators, and haul trucks to meet daily multi-GAR coal production targets.',
-        'Conduct daily P5M safety briefings and inspect pit slope and haul road safety conditions.',
-        'Coordinate with Coal Quality team to prevent dilution and maintain seam integrity.',
-      ],
-      id: [
-        'Mengawasi tim shift, ekskavator, dan dump truck guna memenuhi target produksi harian batubara multi-GAR.',
-        'Memimpin briefing keselamatan P5M harian serta memeriksa kondisi lereng pit dan jalan angkut.',
-        'Berkoordinasi dengan tim Kualitas Batubara untuk mencegah dilusi dan menjaga kemurnian lapisan.',
-      ],
-    },
-    requirements: {
-      en: [
-        'Bachelor’s degree in Mining Engineering or related technical discipline.',
-        'POP (Pengawas Operasional Pertama) certification preferred.',
-        'Minimum 3 years of experience in open-pit coal mining operations.',
-      ],
-      id: [
-        'Sarjana (S1) Teknik Pertambangan atau disiplin teknik terkait.',
-        'Memiliki sertifikasi POP (Pengawas Operasional Pertama) menjadi nilai tambah.',
-        'Pengalaman minimal 3 tahun di operasional tambang batubara terbuka.',
-      ],
-    },
-  },
-  {
-    id: 'job-coal-qc-analyst',
-    title: {
-      en: 'Coal Quality Control & Lab Analyst',
-      id: 'Analis Kontrol Kualitas & Laboratorium Batubara',
-    },
-    department: {
-      en: 'Quality Assurance',
-      id: 'Penjaminan Mutu',
-    },
-    location: {
-      en: 'Mining Site / Port Stockpile',
-      id: 'Lokasi Tambang / Stockpile Pelabuhan',
-    },
-    type: {
-      en: 'Full-Time · Roster',
-      id: 'Penuh Waktu · Roster',
-    },
-    experience: '2–4 Years',
-    postedDate: '2026-11-20',
-    isActive: true,
-    summary: {
-      en: 'Manage ASTM/ISO coal sampling, stockpile blending verification, moisture/ash/GAR testing, and pre-shipment quality documentation.',
-      id: 'Mengelola pengambilan sampel batubara standar ASTM/ISO, verifikasi blending stockpile, pengujian kadar air/abu/GAR, dan dokumentasi mutu pra-pengapalan.',
-    },
-    responsibilities: {
-      en: [
-        'Perform ROM and crushed stockpile sampling to monitor calorific value (GAR), TM, Ash, and Total Sulfur.',
-        'Prepare blending recommendations to meet exact domestic and export buyer contract tolerances.',
-        'Liaise with independent third-party surveyors during barge and mother vessel loading.',
-      ],
-      id: [
-        'Melaksanakan sampling stockpile ROM dan crushing untuk memantau nilai kalori (GAR), TM, Abu, dan Total Sulfur.',
-        'Menyusun rekomendasi blending agar sesuai dengan toleransi kontrak pembeli domestik dan ekspor.',
-        'Berkoordinasi dengan surveyor independen selama proses pemuatan ke tongkang maupun kapal induk.',
-      ],
-    },
-    requirements: {
-      en: [
-        'Diploma or Bachelor’s degree in Chemical Engineering, Chemistry, Geology, or Mining.',
-        'Familiar with ASTM/ISO coal testing procedures and stockpile quality control.',
-        'Detail-oriented with strong analytical and reporting skills.',
-      ],
-      id: [
-        'Diploma atau Sarjana Teknik Kimia, Kimia, Geologi, atau Pertambangan.',
-        'Menguasai prosedur uji batubara standar ASTM/ISO dan kontrol mutu stockpile.',
-        'Teliti serta memiliki kemampuan analisis dan pelaporan yang baik.',
-      ],
-    },
-  },
-  {
-    id: 'job-hse-officer',
-    title: {
-      en: 'HSE & Environmental Compliance Officer',
-      id: 'Staf K3 & Kepatuhan Lingkungan (HSE)',
-    },
-    department: {
-      en: 'Health, Safety & Environment',
-      id: 'Kesehatan, Keselamatan & Lingkungan',
-    },
-    location: {
-      en: 'Mining Site (Indonesia)',
-      id: 'Lokasi Tambang (Indonesia)',
-    },
-    type: {
-      en: 'Full-Time · On-Site',
-      id: 'Penuh Waktu · Di Lokasi Tambang',
-    },
-    experience: '2–5 Years',
-    postedDate: '2026-11-25',
-    isActive: true,
-    summary: {
-      en: 'Drive occupational health, zero-accident programs, environmental monitoring, and reclamation compliance across operational zones.',
-      id: 'Menggerakkan program kesehatan kerja, zero-accident, pemantauan lingkungan, dan kepatuhan reklamasi di seluruh zona operasional.',
-    },
-    responsibilities: {
-      en: [
-        'Conduct routine workplace hazard inspections (IBPR/JSA) across pit, workshop, and haul corridors.',
-        'Monitor settling ponds, water quality, dust control, and progressive reclamation metrics.',
-        'Lead safety inductions, emergency drills, and regulatory HSE reporting.',
-      ],
-      id: [
-        'Melakukan inspeksi bahaya kerja rutin (IBPR/JSA) di area pit, bengkel alat berat, dan jalan angkut.',
-        'Memantau kolam pengendapan, kualitas air, pengendalian debu, serta capaian reklamasi bertahap.',
-        'Memimpin induksi keselamatan, simulasi tanggap darurat, dan pelaporan regulasi K3LH.',
-      ],
-    },
-    requirements: {
-      en: [
-        'Bachelor’s degree in Occupational Health & Safety, Environmental Engineering, or related field.',
-        'AK3 Umum or mining safety certification required.',
-        'Strong understanding of Indonesian SMKP Minerba and environmental regulations.',
-      ],
-      id: [
-        'Sarjana (S1) Keselamatan & Kesehatan Kerja (K3), Teknik Lingkungan, atau bidang terkait.',
-        'Wajib memiliki sertifikasi AK3 Umum atau sertifikasi keselamatan pertambangan.',
-        'Memahami regulasi SMKP Minerba dan ketentuan lingkungan hidup di Indonesia.',
-      ],
-    },
-  },
-  {
-    id: 'job-coal-marketing',
-    title: {
-      en: 'Coal Marketing & Export Commercial Executive',
-      id: 'Eksekutif Pemasaran & Ekspor Batubara',
-    },
-    department: {
-      en: 'Commercial & Marketing',
-      id: 'Komersial & Pemasaran',
-    },
-    location: {
-      en: 'Jakarta / Hybrid',
-      id: 'Jakarta / Hibrida',
-    },
-    type: {
-      en: 'Full-Time',
-      id: 'Penuh Waktu',
-    },
-    experience: '3+ Years',
-    postedDate: '2026-12-01',
-    isActive: true,
-    summary: {
-      en: 'Develop domestic industrial buyers and international export relationships, prepare multi-GAR commercial proposals, and coordinate contract fulfillment.',
-      id: 'Mengembangkan jaringan pembeli industri domestik dan ekspor internasional, menyusun penawaran komersial multi-GAR, dan mengoordinasikan pelaksanaan kontrak.',
-    },
-    responsibilities: {
-      en: [
-        'Manage inbound commercial inquiries received via marketing.prod@petroshield.id and trade channels.',
-        'Prepare FOB/CIF coal quotations, review shipment schedules, and track vessel laycan milestones.',
-        'Build durable, trust-based partnerships with utilities, traders, and industrial end-users.',
-      ],
-      id: [
-        'Menangani penawaran dan permintaan komersial yang masuk melalui marketing.prod@petroshield.id.',
-        'Menyusun penawaran harga batubara FOB/CIF, meninjau jadwal pengapalan, dan memantau laycan kapal.',
-        'Membangun kemitraan jangka panjang berlandaskan kepercayaan dengan pembangkit listrik, trader, dan industri.',
-      ],
-    },
-    requirements: {
-      en: [
-        'Bachelor’s degree in Business, Economics, International Trade, or Engineering.',
-        'Proven track record in thermal coal trading, DMO compliance, or export logistics.',
-        'Fluent in Indonesian and English (written and spoken).',
-      ],
-      id: [
-        'Sarjana (S1) Bisnis, Ekonomi, Perdagangan Internasional, atau Teknik.',
-        'Berpengalaman dalam pemasaran batubara termal, kepatuhan DMO, atau logistik ekspor.',
-        'Fasih berbahasa Indonesia dan Inggris secara lisan maupun tulisan.',
-      ],
-    },
-  },
-];

@@ -10,8 +10,8 @@ import { siteConfig } from '../config/siteConfig';
 
 export default function CompanyProfilePage() {
   const { lang, t, content } = useApp();
-  const { operationsShowcase, multiGarSpecs, company } = content;
-  const [activeSpec, setActiveSpec] = useState(multiGarSpecs[1] || multiGarSpecs[0]);
+  const { operationsShowcase, servicePortfolio, company } = content;
+  const [activeService, setActiveService] = useState(servicePortfolio[0]);
   const [activeGalleryIdx, setActiveGalleryIdx] = useState({});
 
   const breadcrumbs = [
@@ -24,11 +24,15 @@ export default function CompanyProfilePage() {
 
       <PageHeader
         label={lang === 'id' ? 'Profil Perusahaan Resmi' : 'Corporate Profile'}
-        title={lang === 'id' ? 'Profil Perusahaan & Batubara Multi-GAR' : 'Company Profile & Multi-GAR Coal'}
+        title={
+          lang === 'id'
+            ? 'Profil Perusahaan & Layanan Multidisiplin'
+            : 'Company Profile & Multi-Disciplinary Services'
+        }
         desc={
           lang === 'id'
-            ? 'Ikhtisar identitas korporasi, lini bisnis pertambangan batubara, serta spesifikasi produk multi-GAR untuk pasar domestik dan internasional.'
-            : 'Corporate overview, coal mining operations, and quality-controlled multi-GAR coal specifications for domestic and international export markets.'
+            ? 'Ikhtisar korporasi serta lima pilar layanan terpadu: Perdagangan Batubara & Energi Lainnya, PJK3, Pest Control, Jasa Keamanan, dan Wellness Program.'
+            : 'Corporate overview and five integrated business pillars: Coal & Energy Trading, PJK3 Safety Services, Pest Control, Security Services, and Corporate Wellness Programs.'
         }
         breadcrumbs={breadcrumbs}
       />
@@ -58,10 +62,8 @@ export default function CompanyProfilePage() {
                   <span className="sm:col-span-2 font-semibold text-brand-black">{t(company.industry)}</span>
                 </div>
                 <div className="py-3 px-2 -mx-2 rounded hover:bg-brand-warm/80 transition-colors grid grid-cols-1 sm:grid-cols-3 gap-2">
-                  <span className="text-brand-gray-600 font-medium">{lang === 'id' ? 'Produk Inti' : 'Core Product'}</span>
-                  <span className="sm:col-span-2 font-semibold text-copper">
-                    {lang === 'id' ? 'Batubara Multi-GAR' : 'Multi-GAR Coal'}
-                  </span>
+                  <span className="text-brand-gray-600 font-medium">{lang === 'id' ? 'Lini Layanan' : 'Business Lines'}</span>
+                  <span className="sm:col-span-2 font-semibold text-copper">{t(company.businessScope)}</span>
                 </div>
                 <div className="py-3 px-2 -mx-2 rounded hover:bg-brand-warm/80 transition-colors grid grid-cols-1 sm:grid-cols-3 gap-2">
                   <span className="text-brand-gray-600 font-medium">{lang === 'id' ? 'Jangkauan Pasar' : 'Markets'}</span>
@@ -74,7 +76,7 @@ export default function CompanyProfilePage() {
                   <span className="sm:col-span-2 text-brand-gray-800">{t(company.established)}</span>
                 </div>
                 <div className="py-3 px-2 -mx-2 rounded hover:bg-brand-warm/80 transition-colors grid grid-cols-1 sm:grid-cols-3 gap-2">
-                  <span className="text-brand-gray-600 font-medium">{lang === 'id' ? 'Lokasi Tambang' : 'Mining Site'}</span>
+                  <span className="text-brand-gray-600 font-medium">{lang === 'id' ? 'Wilayah Operasi' : 'Operational Footprint'}</span>
                   <span className="sm:col-span-2 text-brand-gray-800">{t(company.miningSite)}</span>
                 </div>
                 <div className="py-3 px-2 -mx-2 rounded hover:bg-brand-warm/80 transition-colors grid grid-cols-1 sm:grid-cols-3 gap-2">
@@ -109,7 +111,7 @@ export default function CompanyProfilePage() {
               <div className="group rounded-brand-lg overflow-hidden border border-brand-gray-200 shadow-card hover:shadow-lifted bg-brand-black h-[320px] sm:h-[380px] transition-shadow duration-300">
                 <img
                   src={asset('/assets/img/dump-truck-pit-mine.jpg')}
-                  alt="PT Petroshield Global Nusantara open-pit coal haulage operations"
+                  alt="PT Petroshield Global Nusantara energy and industrial operations"
                   className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 />
               </div>
@@ -120,15 +122,15 @@ export default function CompanyProfilePage() {
           <div>
             <div className="max-w-2xl mb-12">
               <span className="text-xs font-semibold uppercase tracking-[2.5px] text-copper block mb-2">
-                {lang === 'id' ? 'Bisnis Inti & Layanan' : 'Core Business & Services'}
+                {lang === 'id' ? 'Lini Bisnis & Aktivitas' : 'Business Lines & Operations'}
               </span>
               <h2 className="text-3xl sm:text-4xl font-heading font-bold text-brand-black mb-3">
-                {lang === 'id' ? 'Operasional Pertambangan & Logistik' : 'Mining Operations & Capabilities'}
+                {lang === 'id' ? 'Perdagangan Energi & Jasa Terpadu' : 'Energy Trading & Multi-Disciplinary Services'}
               </h2>
               <p className="text-brand-gray-600 text-base">
                 {lang === 'id'
-                  ? 'Dokumentasi aktivitas penambangan terbuka, pemuatan armada berat, hingga pengendalian kualitas stockpile.'
-                  : 'Integrated open-pit coal extraction, heavy fleet haulage, quality blending, and logistics fulfillment.'}
+                  ? 'Sinergi pasokan energi batubara & komoditas energi lainnya bersama layanan PJK3, jasa keamanan, pest control, dan wellness program.'
+                  : 'Integrating coal & broader energy trading with PJK3 safety engineering, security services, pest control, and employee wellness.'}
               </p>
             </div>
 
@@ -200,33 +202,33 @@ export default function CompanyProfilePage() {
             </div>
           </div>
 
-          {/* 3. MULTI-GAR SPECIFICATION EXPLORER */}
-          <div id="multi-gar" className="pt-8 border-t border-brand-gray-200">
+          {/* 3. MULTI-DISCIPLINARY SERVICE PORTFOLIO EXPLORER */}
+          <div id="services" className="pt-8 border-t border-brand-gray-200">
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
               <div className="max-w-2xl">
                 <span className="text-xs font-semibold uppercase tracking-[2.5px] text-copper block mb-3">
-                  {lang === 'id' ? 'Spesifikasi Produk Utama' : 'Key Product Portfolio'}
+                  {lang === 'id' ? 'Portofolio Lintas Disiplin' : 'Service Portfolio'}
                 </span>
                 <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-brand-black tracking-tight leading-tight">
-                  {lang === 'id' ? 'Spektrum Batubara Multi-GAR.' : 'Multi-GAR Coal Grades.'}
+                  {lang === 'id' ? '5 Pilar Layanan Petroshield.' : '5 Integrated Business Pillars.'}
                 </h2>
               </div>
               <p className="text-brand-gray-600 font-medium max-w-sm md:text-right text-sm sm:text-base">
                 {lang === 'id'
-                  ? 'Tersedia dalam berbagai rentang nilai kalori (GAR) sesuai kontrak domestik maupun ekspor.'
-                  : 'Available across varied calorific values (GAR) with verifiable pre-shipment quality control.'}
+                  ? 'Pilih setiap pilar layanan untuk meninjau cakupan teknis dan standar kerja kami.'
+                  : 'Select any discipline below to review operational scope and service standards.'}
               </p>
             </div>
 
             <div className="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start">
               <div className="w-full lg:w-1/3 flex flex-col gap-1 border-l border-brand-gray-200">
-                {multiGarSpecs.map((spec) => {
-                  const isActive = activeSpec.id === spec.id;
+                {servicePortfolio.map((item) => {
+                  const isActive = activeService.id === item.id;
                   return (
-                    <React.Fragment key={spec.id}>
+                    <React.Fragment key={item.id}>
                       <button
                         type="button"
-                        onClick={() => setActiveSpec(spec)}
+                        onClick={() => setActiveService(item)}
                         className={`text-left pl-6 py-4 transition-all duration-300 border-l-2 -ml-[1px] w-full ${
                           isActive
                             ? 'border-copper bg-copper-subtle'
@@ -235,18 +237,18 @@ export default function CompanyProfilePage() {
                       >
                         <div className="flex items-start gap-4">
                           <span
-                            className={`font-heading text-xs font-bold pt-1 ${
+                            className={`font-heading text-xs font-bold pt-1 shrink-0 ${
                               isActive ? 'text-copper' : 'text-brand-gray-400'
                             }`}
                           >
-                            {spec.code}
+                            {item.code}
                           </span>
                           <h3
                             className={`font-heading font-bold text-sm sm:text-base leading-snug ${
                               isActive ? 'text-brand-black' : 'text-brand-gray-600'
                             }`}
                           >
-                            {t(spec.title)}
+                            {t(item.title)}
                           </h3>
                         </div>
                       </button>
@@ -254,10 +256,10 @@ export default function CompanyProfilePage() {
                       {isActive && (
                         <div className="lg:hidden pl-6 pr-3 py-3 border-l-2 border-copper -ml-[1px] bg-white rounded-r-brand">
                           <p className="text-sm text-brand-gray-600 leading-relaxed mb-4">
-                            {t(spec.summary)}
+                            {t(item.summary)}
                           </p>
                           <div className="divide-y divide-brand-gray-100 text-xs">
-                            {spec.specs.map((row, idx) => (
+                            {item.specs.map((row, idx) => (
                               <div key={idx} className="py-2 flex flex-col gap-0.5">
                                 <span className="font-semibold text-brand-gray-600">{t(row.label)}</span>
                                 <span className="text-brand-black font-medium">{t(row.value)}</span>
@@ -272,24 +274,24 @@ export default function CompanyProfilePage() {
               </div>
 
               <div
-                key={activeSpec.id}
+                key={activeService.id}
                 className="hidden lg:block w-full lg:w-2/3 bg-white border border-brand-gray-200 rounded-brand-lg p-8 sm:p-10 shadow-subtle animate-panel-in"
               >
                 <div className="flex items-center gap-4 mb-6">
-                  <span className="font-heading text-2xl text-copper font-bold">{activeSpec.code}</span>
+                  <span className="font-heading text-2xl text-copper font-bold">{activeService.code}</span>
                   <div className="h-px bg-brand-gray-200 flex-1" />
                 </div>
 
                 <h3 className="font-heading font-extrabold text-2xl sm:text-3xl text-brand-black mb-4 leading-tight">
-                  {t(activeSpec.title)}
+                  {t(activeService.title)}
                 </h3>
 
                 <p className="text-brand-gray-600 text-base sm:text-lg leading-relaxed mb-8">
-                  {t(activeSpec.summary)}
+                  {t(activeService.summary)}
                 </p>
 
                 <div className="border-t border-brand-gray-200 divide-y divide-brand-gray-200">
-                  {activeSpec.specs.map((row, i) => (
+                  {activeService.specs.map((row, i) => (
                     <div key={i} className="py-3.5 px-2 -mx-2 rounded hover:bg-brand-warm/70 transition-colors grid grid-cols-3 gap-4 text-sm">
                       <span className="text-brand-gray-600 font-medium">{t(row.label)}</span>
                       <span className="col-span-2 text-brand-black font-semibold">{t(row.value)}</span>

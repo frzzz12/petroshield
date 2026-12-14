@@ -84,7 +84,7 @@ export default function SEO({
           lang === 'id'
             ? content.overview.headline.id
             : content.overview.headline.en,
-        industry: 'Coal Mining',
+        industry: 'Energy Trading and Multi-Disciplinary Industrial Services',
         contactPoint: {
           '@type': 'ContactPoint',
           email: content.company.email || siteConfig.primaryEmail,

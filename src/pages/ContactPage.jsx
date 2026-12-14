@@ -24,7 +24,7 @@ export default function ContactPage() {
     email: '',
     phone: '',
     organization: '',
-    subject: lang === 'id' ? 'Permintaan Pasokan Batubara Multi-GAR' : 'Multi-GAR Coal Supply Inquiry',
+    subject: lang === 'id' ? 'Perdagangan Batubara & Energi Lainnya' : 'Coal & Energy Trading Inquiry',
     message: '',
     gdprConsent: false,
   });
@@ -57,7 +57,7 @@ export default function ContactPage() {
       email: '',
       phone: '',
       organization: '',
-      subject: lang === 'id' ? 'Permintaan Pasokan Batubara Multi-GAR' : 'Multi-GAR Coal Supply Inquiry',
+      subject: lang === 'id' ? 'Perdagangan Batubara & Energi Lainnya' : 'Coal & Energy Trading Inquiry',
       message: '',
       gdprConsent: false,
     });
@@ -86,8 +86,8 @@ export default function ContactPage() {
         title={lang === 'id' ? 'Kontak & Informasi Perusahaan' : 'Contact & Commercial Desk'}
         desc={
           lang === 'id'
-            ? `Hubungi divisi pemasaran & produksi kami di ${company.email} untuk informasi pasokan batubara multi-GAR, kemitraan, maupun masukan.`
-            : `Reach our marketing and operations desk at ${company.email} for multi-GAR coal supply inquiries, partnerships, or corporate feedback.`
+            ? `Hubungi tim kami di ${company.email} untuk kebutuhan perdagangan batubara & energi lainnya, layanan PJK3, pest control, jasa keamanan, maupun wellness program.`
+            : `Reach our commercial & multi-service team at ${company.email} for coal & energy trading, PJK3 safety, pest control, security services, or wellness program inquiries.`
         }
         breadcrumbs={breadcrumbs}
       />
@@ -106,8 +106,8 @@ export default function ContactPage() {
                 </h2>
                 <p className="text-brand-gray-600 text-base leading-relaxed">
                   {lang === 'id'
-                    ? 'Kami siap melayani permintaan penawaran batubara multi-GAR (domestik & ekspor), informasi kemitraan tambang, serta pertanyaan umum.'
-                    : 'We welcome commercial inquiries for domestic and international multi-GAR coal supply, operational partnerships, and general corporate feedback.'}
+                    ? 'Kami siap melayani penawaran perdagangan batubara & energi lainnya, jasa PJK3, pest control, jasa keamanan, hingga wellness program perusahaan.'
+                    : 'We welcome commercial inquiries across coal & energy trading, PJK3 occupational safety, integrated pest control, security services, and corporate wellness.'}
                 </p>
               </div>
 
@@ -313,14 +313,23 @@ export default function ContactPage() {
                       onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                       className="w-full px-4 py-3 rounded-brand border border-brand-gray-200 bg-brand-warm text-brand-gray-800 text-sm focus:outline-none focus:border-copper"
                     >
-                      <option value={lang === 'id' ? 'Permintaan Pasokan Batubara Multi-GAR' : 'Multi-GAR Coal Supply Inquiry'}>
-                        {lang === 'id' ? 'Permintaan Pasokan Batubara Multi-GAR' : 'Multi-GAR Coal Supply Inquiry'}
+                      <option value={lang === 'id' ? 'Perdagangan Batubara & Energi Lainnya' : 'Coal & Energy Trading Inquiry'}>
+                        {lang === 'id' ? 'Perdagangan Batubara & Energi Lainnya' : 'Coal & Energy Trading Inquiry'}
                       </option>
-                      <option value={lang === 'id' ? 'Kemitraan Operasional & Logistik' : 'Operational & Logistics Partnership'}>
-                        {lang === 'id' ? 'Kemitraan Operasional & Logistik' : 'Operational & Logistics Partnership'}
+                      <option value={lang === 'id' ? 'Layanan PJK3 (Keselamatan & Kesehatan Kerja)' : 'PJK3 Occupational Safety Services'}>
+                        {lang === 'id' ? 'Layanan PJK3 (Keselamatan & Kesehatan Kerja)' : 'PJK3 Occupational Safety Services'}
                       </option>
-                      <option value={lang === 'id' ? 'Umpan Balik & Pertanyaan Umum' : 'Visitor Feedback & General Inquiry'}>
-                        {lang === 'id' ? 'Umpan Balik & Pertanyaan Umum' : 'Visitor Feedback & General Inquiry'}
+                      <option value={lang === 'id' ? 'Layanan Pest Control Terpadu' : 'Integrated Pest Control Services'}>
+                        {lang === 'id' ? 'Layanan Pest Control Terpadu' : 'Integrated Pest Control Services'}
+                      </option>
+                      <option value={lang === 'id' ? 'Jasa Keamanan (Security Services)' : 'Corporate & Site Security Services'}>
+                        {lang === 'id' ? 'Jasa Keamanan (Security Services)' : 'Corporate & Site Security Services'}
+                      </option>
+                      <option value={lang === 'id' ? 'Corporate Wellness Program' : 'Corporate Wellness Program'}>
+                        {lang === 'id' ? 'Corporate Wellness Program' : 'Corporate Wellness Program'}
+                      </option>
+                      <option value={lang === 'id' ? 'Kemitraan & Pertanyaan Umum' : 'Partnership & General Inquiry'}>
+                        {lang === 'id' ? 'Kemitraan & Pertanyaan Umum' : 'Partnership & General Inquiry'}
                       </option>
                     </select>
                   </div>

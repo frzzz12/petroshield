@@ -23,17 +23,17 @@ export default function OperationsSlider() {
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
           <div>
             <span className="text-xs font-semibold uppercase tracking-[2.5px] text-copper block mb-2">
-              {lang === 'id' ? 'Bisnis Inti & Layanan' : 'Core Business & Services'}
+              {lang === 'id' ? 'Bisnis Inti & Layanan Multidisiplin' : 'Core Business & Multi-Disciplinary Services'}
             </span>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-brand-black mb-3">
               {lang === 'id'
-                ? 'Produksi & Pemasaran Batubara Multi-GAR'
-                : 'Multi-GAR Coal Mining & Supply'}
+                ? 'Perdagangan Energi & Jasa Korporasi Terpadu'
+                : 'Energy Trading & Integrated Industrial Services'}
             </h2>
-            <p className="text-brand-gray-600 text-sm sm:text-base max-w-xl">
+            <p className="text-brand-gray-600 text-sm sm:text-base max-w-2xl">
               {lang === 'id'
-                ? 'Operasional pertambangan batubara yang konsisten, terkontrol mutunya, dan siap memenuhi kebutuhan domestik maupun ekspor.'
-                : 'Consistent, quality-controlled coal mining operations serving domestic industrial consumption and international export markets.'}
+                ? 'Mencakup perdagangan batubara multi-GAR & energi lainnya, layanan PJK3, pest control, jasa keamanan, dan wellness program.'
+                : 'Encompassing multi-GAR coal & energy trading alongside PJK3 safety services, pest control, security guarding, and wellness programs.'}
             </p>
           </div>
 
@@ -96,7 +96,7 @@ export default function OperationsSlider() {
                   to="/company-profile"
                   className="inline-flex items-center gap-1.5 text-xs font-semibold text-copper hover:text-copper-dark uppercase tracking-wider"
                 >
-                  <span className="group-hover:underline">{lang === 'id' ? 'Lihat Profil & Spesifikasi' : 'View Profile & Specs'}</span>
+                  <span className="group-hover:underline">{lang === 'id' ? 'Lihat Detail Layanan' : 'Explore Service Details'}</span>
                   <ArrowRight className="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />
                 </Link>
               </div>
@@ -112,8 +112,8 @@ export default function OperationsSlider() {
           >
             <span>
               {lang === 'id'
-                ? 'Lihat Profil Perusahaan & Batubara Multi-GAR'
-                : 'Explore Company Profile & Multi-GAR Specs'}
+                ? 'Lihat Profil Perusahaan & Semua Layanan'
+                : 'Explore Company Profile & All Services'}
             </span>
             <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" aria-hidden="true" />
           </Link>

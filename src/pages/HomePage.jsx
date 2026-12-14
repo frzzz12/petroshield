@@ -5,12 +5,12 @@ import {
   Eye,
   Target,
   ShieldCheck,
+  Shield,
   Flame,
   Ship,
-  Factory,
   Zap,
-  FlaskConical,
-  Leaf,
+  Bug,
+  HeartPulse,
   FileText,
   Mail,
   FileDown,
@@ -30,33 +30,33 @@ export default function HomePage() {
   const marketCapabilities = [
     {
       icon: Zap,
-      label: lang === 'id' ? 'Pembangkit Listrik (PLTU)' : 'Power Generation Utilities',
-      sub: lang === 'id' ? 'Pasokan Termal Multi-GAR' : 'Multi-GAR Thermal Supply',
-    },
-    {
-      icon: Factory,
-      label: lang === 'id' ? 'Industri Semen & Manufaktur' : 'Cement & Manufacturing',
-      sub: lang === 'id' ? 'Kalori Sesuai Kebutuhan Boiler' : 'Tailored Boiler Calorific Tiers',
-    },
-    {
-      icon: Ship,
-      label: lang === 'id' ? 'Ekspor & Domestik' : 'Domestic & International Export',
-      sub: lang === 'id' ? 'Pengiriman Terjadwal & Andal' : 'Reliable Schedule Fulfillment',
-    },
-    {
-      icon: FlaskConical,
-      label: lang === 'id' ? 'Kontrol Kualitas Ketat' : 'Strict Quality Control',
-      sub: lang === 'id' ? 'Sampling & Uji Lab Terverifikasi' : 'Verified Sampling & COA',
+      label: lang === 'id' ? 'Batubara & Energi Lainnya' : 'Coal & Energy Trading',
+      sub: lang === 'id' ? 'Pasokan Multi-GAR & Komoditas Energi' : 'Multi-GAR Coal & Energy Supply',
     },
     {
       icon: ShieldCheck,
-      label: lang === 'id' ? 'Keselamatan Kerja (K3)' : 'Occupational Health & Safety',
-      sub: lang === 'id' ? 'Prioritas Zero-Harm Tambang' : 'Safety-First Operations',
+      label: lang === 'id' ? 'Layanan PJK3' : 'PJK3 OHS Services',
+      sub: lang === 'id' ? 'Keselamatan & Kesehatan Kerja' : 'Occupational Safety & Compliance',
     },
     {
-      icon: Leaf,
-      label: lang === 'id' ? 'Pertambangan Berkelanjutan' : 'Sustainable Mining Practices',
-      sub: lang === 'id' ? 'Minimalkan Dampak Lingkungan' : 'Environmental Stewardship',
+      icon: Bug,
+      label: lang === 'id' ? 'Pest Control Terpadu' : 'Integrated Pest Control',
+      sub: lang === 'id' ? 'Proteksi Hama & Higienitas Fasilitas' : 'Industrial & Facility Hygiene',
+    },
+    {
+      icon: Shield,
+      label: lang === 'id' ? 'Jasa Keamanan' : 'Security Services',
+      sub: lang === 'id' ? 'Pengamanan Aset & Area Proyek' : 'Site & Corporate Guarding',
+    },
+    {
+      icon: HeartPulse,
+      label: lang === 'id' ? 'Wellness Program' : 'Corporate Wellness Program',
+      sub: lang === 'id' ? 'Kesehatan & Kebugaran Karyawan' : 'Workforce Health & Vitality',
+    },
+    {
+      icon: Ship,
+      label: lang === 'id' ? 'Pasar Domestik & Ekspor' : 'Domestic & International Reach',
+      sub: lang === 'id' ? 'Pengiriman & Layanan Terjadwal' : 'Dependable Commercial Delivery',
     },
   ];
 
@@ -94,14 +94,22 @@ export default function HomePage() {
                 </p>
               ))}
 
-              {/* Key Facts Specification Table from PDF Page 2 */}
+              {/* Key Facts Specification Table */}
               <div className="border-t border-brand-gray-200 divide-y divide-brand-gray-200 pt-1">
                 <div className="py-3 px-2 -mx-2 rounded hover:bg-white/90 hover:pl-3.5 transition-all duration-200 grid grid-cols-3 gap-4 text-sm">
                   <span className="text-brand-gray-600 font-medium">
-                    {lang === 'id' ? 'Produk Utama' : 'Core Product'}
+                    {lang === 'id' ? 'Fokus Usaha' : 'Core Focus'}
                   </span>
                   <span className="col-span-2 font-semibold text-brand-black">
-                    {lang === 'id' ? 'Batubara Multi-GAR' : 'Multi-GAR coal'}
+                    {t(company.industry)}
+                  </span>
+                </div>
+                <div className="py-3 px-2 -mx-2 rounded hover:bg-white/90 hover:pl-3.5 transition-all duration-200 grid grid-cols-3 gap-4 text-sm">
+                  <span className="text-brand-gray-600 font-medium">
+                    {lang === 'id' ? 'Lini Layanan' : 'Business Lines'}
+                  </span>
+                  <span className="col-span-2 font-semibold text-copper">
+                    {t(company.businessScope)}
                   </span>
                 </div>
                 <div className="py-3 px-2 -mx-2 rounded hover:bg-white/90 hover:pl-3.5 transition-all duration-200 grid grid-cols-3 gap-4 text-sm">
@@ -114,13 +122,7 @@ export default function HomePage() {
                 </div>
                 <div className="py-3 px-2 -mx-2 rounded hover:bg-white/90 hover:pl-3.5 transition-all duration-200 grid grid-cols-3 gap-4 text-sm">
                   <span className="text-brand-gray-600 font-medium">
-                    {lang === 'id' ? 'Tahun Berdiri' : 'Established'}
-                  </span>
-                  <span className="col-span-2 text-brand-gray-800">{t(company.established)}</span>
-                </div>
-                <div className="py-3 px-2 -mx-2 rounded hover:bg-white/90 hover:pl-3.5 transition-all duration-200 grid grid-cols-3 gap-4 text-sm">
-                  <span className="text-brand-gray-600 font-medium">
-                    {lang === 'id' ? 'Lokasi Tambang' : 'Mining Site'}
+                    {lang === 'id' ? 'Wilayah Operasi' : 'Operational Footprint'}
                   </span>
                   <span className="col-span-2 text-brand-gray-800">{t(company.miningSite)}</span>
                 </div>
@@ -286,8 +288,8 @@ export default function HomePage() {
                 </h2>
                 <p className="text-brand-gray-600 text-sm sm:text-base mt-2 max-w-2xl">
                   {lang === 'id'
-                    ? 'Standar operasional bertanggung jawab yang menjaga keselamatan tenaga kerja, lingkungan, dan nilai jangka panjang.'
-                    : 'Operational standards built on sustainability, occupational health and safety, and shared stakeholder value.'}
+                    ? 'Standar operasional multidisiplin yang menjaga keselamatan tenaga kerja, higienitas fasilitas, keamanan aset, serta pasokan energi andal.'
+                    : 'Multi-disciplinary operational standards protecting worker safety, facility hygiene, asset security, and dependable energy supply.'}
                 </p>
               </div>
               <Link
@@ -333,8 +335,8 @@ export default function HomePage() {
                   </span>
                   <h3 className="text-2xl sm:text-3xl font-heading font-bold text-brand-black leading-snug">
                     {lang === 'id'
-                      ? 'Mitra bisnis yang andal, kompetitif, dan berkelanjutan di industri energi.'
-                      : 'A reliable, competitive, and sustainable business partner in the energy industry.'}
+                      ? 'Mitra multidisiplin yang andal, kompetitif, dan berkelanjutan di sektor energi & jasa industri.'
+                      : 'A reliable, competitive, and sustainable partner across energy trading and industrial services.'}
                   </h3>
                 </div>
 
@@ -362,16 +364,16 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5.5 INDUSTRY SECTORS & STANDARDS MARQUEE */}
+      {/* 5.5 MULTI-DISCIPLINARY CAPABILITIES MARQUEE */}
       <section className="py-14 sm:py-16 bg-white border-t border-b border-brand-gray-200 overflow-hidden">
         <div className="max-w-[1280px] mx-auto px-5 sm:px-6 lg:px-8 mb-8 sm:mb-10 text-center">
           <span className="text-xs font-semibold uppercase tracking-[2.5px] text-copper block mb-2">
-            {lang === 'id' ? 'Aplikasi Industri & Standar' : 'Industry Applications & Standards'}
+            {lang === 'id' ? 'Layanan & Kapabilitas Multidisiplin' : 'Multi-Disciplinary Capabilities'}
           </span>
           <h2 className="text-2xl sm:text-3xl font-heading font-bold text-brand-black">
             {lang === 'id'
-              ? 'Mendukung Sektor Energi Domestik & Global'
-              : 'Powering Domestic & International Energy Markets'}
+              ? 'Solusi Energi, Keselamatan, Keamanan, Sanitasi & Wellness'
+              : 'Integrated Energy, Safety, Security, Hygiene & Wellness'}
           </h2>
         </div>
 
@@ -417,13 +419,13 @@ export default function HomePage() {
           </div>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-white mb-4">
             {lang === 'id'
-              ? 'Tertarik Bermitra dengan PT Petroshield Global Nusantara?'
-              : 'Ready to Partner With PT Petroshield Global Nusantara?'}
+              ? 'Butuh Pasokan Energi atau Layanan PJK3, Keamanan, Pest Control & Wellness?'
+              : 'Looking for Energy Supply or PJK3, Security, Pest Control & Wellness Partners?'}
           </h2>
           <p className="text-white/85 text-sm sm:text-base max-w-2xl mx-auto mb-8 leading-relaxed">
             {lang === 'id'
-              ? `Hubungi tim pemasaran & produksi kami melalui ${company.email} untuk permintaan pasokan batubara multi-GAR, atau pelajari profil perusahaan kami secara lengkap.`
-              : `Reach our commercial team at ${company.email} for multi-GAR coal supply inquiries, or explore our full corporate profile and product specifications.`}
+              ? `Hubungi tim kami melalui ${company.email} untuk kebutuhan perdagangan batubara & energi lainnya, jasa PJK3, pest control, keamanan, maupun wellness program.`
+              : `Connect with our team at ${company.email} for coal & energy trading inquiries or integrated PJK3, pest control, security, and corporate wellness services.`}
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
             <Link

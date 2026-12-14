@@ -7,14 +7,14 @@ import { siteConfig } from './siteConfig.js';
 export const seoRoutes = {
   '/': {
     title: {
-      en: 'PT Petroshield Global Nusantara — Reliable Partner in the Coal Mining Industry',
-      id: 'PT Petroshield Global Nusantara — Mitra Tepercaya Industri Pertambangan Batubara',
+      en: 'PT Petroshield Global Nusantara — Energy Trading & Multi-Disciplinary Services',
+      id: 'PT Petroshield Global Nusantara — Perdagangan Energi & Jasa Multidisiplin',
     },
     description: {
-      en: 'PT Petroshield Global Nusantara is a coal mining company focused on producing and supplying quality-controlled multi-GAR coal for domestic and international export markets.',
-      id: 'PT Petroshield Global Nusantara adalah perusahaan pertambangan batubara yang berfokus pada produksi dan pasokan batubara multi-GAR terkontrol untuk pasar domestik dan ekspor internasional.',
+      en: 'PT Petroshield Global Nusantara delivers coal & energy commodity trading, PJK3 occupational safety services, pest control, security services, and corporate wellness programs.',
+      id: 'PT Petroshield Global Nusantara menghadirkan perdagangan batubara & energi lainnya, layanan PJK3, pest control, jasa keamanan, dan wellness program multidisiplin.',
     },
-    keywords: 'PT Petroshield Global Nusantara, Petroshield, multi-GAR coal, coal mining Indonesia, batubara Indonesia, coal supplier, export thermal coal',
+    keywords: 'PT Petroshield Global Nusantara, perdagangan energi, batubara multi-GAR, PJK3, pest control, jasa keamanan, wellness program, Indonesia',
     ogType: 'website',
   },
   '/about': {
@@ -23,34 +23,34 @@ export const seoRoutes = {
       id: 'Tentang Kami — Visi, Misi, Sejarah & Tata Kelola | PT Petroshield Global Nusantara',
     },
     description: {
-      en: 'Learn about PT Petroshield Global Nusantara: our vision, mission, corporate history, core commitments, business values, and Good Corporate Governance (GCG).',
-      id: 'Pelajari PT Petroshield Global Nusantara: visi, misi, sejarah perusahaan, komitmen kerja, nilai bisnis, dan Tata Kelola Perusahaan yang Baik (GCG).',
+      en: 'Learn about PT Petroshield Global Nusantara: our multi-disciplinary energy trading, PJK3, security, pest control, and wellness approach governed by Good Corporate Governance.',
+      id: 'Pelajari PT Petroshield Global Nusantara: pendekatan multidisiplin perdagangan energi, PJK3, jasa keamanan, pest control, dan wellness program berlandaskan GCG.',
     },
-    keywords: 'about PT Petroshield Global Nusantara, coal mining vision mission, Good Corporate Governance Indonesia',
+    keywords: 'about PT Petroshield Global Nusantara, multi-disciplinary company Indonesia, PJK3 GCG, corporate vision mission',
     ogType: 'article',
   },
   '/company-profile': {
     title: {
-      en: 'Company Profile & Multi-GAR Coal Operations | PT Petroshield Global Nusantara',
-      id: 'Profil Perusahaan & Operasional Batubara Multi-GAR | PT Petroshield Global Nusantara',
+      en: 'Company Profile — Energy, PJK3, Security, Pest Control & Wellness | PT Petroshield',
+      id: 'Profil Perusahaan — Energi, PJK3, Keamanan, Pest Control & Wellness | PT Petroshield',
     },
     description: {
-      en: 'Official Company Profile of PT Petroshield Global Nusantara: coal mining operations, quality-controlled multi-GAR coal specifications, domestic & export supply, and downloadable PDF profile.',
-      id: 'Profil Perusahaan resmi PT Petroshield Global Nusantara: operasional tambang batubara, spesifikasi batubara multi-GAR, pasokan domestik & ekspor, serta dokumen PDF profil.',
+      en: 'Explore PT Petroshield Global Nusantara service portfolios: multi-GAR coal & energy trading, PJK3 OHS services, integrated pest control, security guarding, and wellness programs.',
+      id: 'Jelajahi lini bisnis PT Petroshield Global Nusantara: perdagangan batubara & energi, PJK3, pest control, jasa keamanan, dan wellness program.',
     },
-    keywords: 'PT Petroshield Global Nusantara company profile, multi-GAR coal specifications, Indonesian coal export, calorific value GAR',
+    keywords: 'PT Petroshield Global Nusantara company profile, multi-GAR coal, energy trading, PJK3 Indonesia, pest control, jasa keamanan, wellness program',
     ogType: 'article',
   },
   '/contact': {
     title: {
-      en: 'Contact Us — Commercial & Marketing Desk | PT Petroshield Global Nusantara',
-      id: 'Kontak Kami — Pemasaran & Penawaran Komersial | PT Petroshield Global Nusantara',
+      en: 'Contact Us — Energy & Multi-Service Commercial Desk | PT Petroshield Global Nusantara',
+      id: 'Kontak Kami — Pemasaran Energi & Jasa Terpadu | PT Petroshield Global Nusantara',
     },
     description: {
-      en: `Get in touch with PT Petroshield Global Nusantara for multi-GAR coal supply inquiries, partnerships, or feedback at ${siteConfig.primaryEmail}.`,
-      id: `Hubungi PT Petroshield Global Nusantara untuk penawaran pasokan batubara multi-GAR, kemitraan bisnis, atau pertanyaan melalui ${siteConfig.primaryEmail}.`,
+      en: `Get in touch with PT Petroshield Global Nusantara at ${siteConfig.primaryEmail} for coal & energy trading, PJK3, pest control, security services, or corporate wellness inquiries.`,
+      id: `Hubungi PT Petroshield Global Nusantara di ${siteConfig.primaryEmail} untuk penawaran batubara & energi, layanan PJK3, pest control, jasa keamanan, maupun wellness program.`,
     },
-    keywords: 'contact PT Petroshield Global Nusantara, marketing.prod@petroshield.id, coal inquiry Indonesia',
+    keywords: 'contact PT Petroshield Global Nusantara, marketing.prod@petroshield.id, PJK3 inquiry, energy trading Indonesia',
     ogType: 'website',
   },
 };

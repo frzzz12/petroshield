@@ -39,8 +39,8 @@ export default function Footer() {
             </div>
             <p className="text-sm text-brand-gray-400 leading-relaxed">
               {lang === 'id'
-                ? 'Perusahaan pertambangan batubara yang memproduksi dan memasok batubara multi-GAR berkualitas untuk pasar domestik dan internasional.'
-                : 'A coal mining company dedicated to producing and supplying consistent, quality-controlled multi-GAR coal for domestic and international markets.'}
+                ? 'Perusahaan multidisiplin di bidang perdagangan batubara & energi lainnya, PJK3, pest control, jasa keamanan, dan wellness program.'
+                : 'A multi-disciplinary company operating across coal & energy trading, PJK3 safety services, pest control, security guarding, and wellness programs.'}
             </p>
           </div>
 
@@ -90,8 +90,8 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link to="/company-profile#multi-gar" className="hover:text-white hover:translate-x-1 transition-all duration-200 inline-block">
-                  {lang === 'id' ? 'Batubara Multi-GAR' : 'Multi-GAR Coal Specs'}
+                <Link to="/company-profile#services" className="hover:text-white hover:translate-x-1 transition-all duration-200 inline-block">
+                  {lang === 'id' ? 'Portofolio Layanan Multidisiplin' : 'Multi-Disciplinary Services'}
                 </Link>
               </li>
               <li>
