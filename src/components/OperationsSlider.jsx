@@ -75,6 +75,7 @@ export default function OperationsSlider() {
                   src={asset(item.images?.[0]?.src)}
                   alt={item.images?.[0]?.alt || t(item.title)}
                   loading="lazy"
+                  style={item.images?.[0]?.objectPosition ? { objectPosition: item.images[0].objectPosition } : undefined}
                   className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/35 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />

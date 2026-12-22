@@ -150,6 +150,7 @@ export default function CompanyProfilePage() {
                           src={asset(currentImg?.src)}
                           alt={currentImg?.alt || t(op.title)}
                           loading="lazy"
+                          style={currentImg?.objectPosition ? { objectPosition: currentImg.objectPosition } : undefined}
                           className="w-full h-full object-cover animate-panel-in transition-transform duration-700 ease-out group-hover:scale-[1.03]"
                         />
                         <span className="absolute top-4 left-4 bg-brand-black/85 group-hover:bg-copper text-copper-light group-hover:text-white text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded transition-colors duration-300">
@@ -171,7 +172,12 @@ export default function CompanyProfilePage() {
                                   : 'border-transparent opacity-60 hover:opacity-100 hover:scale-105'
                               }`}
                             >
-                              <img src={asset(img.src)} alt={img.alt} className="w-full h-full object-cover" />
+                              <img
+                                src={asset(img.src)}
+                                alt={img.alt}
+                                style={img.objectPosition ? { objectPosition: img.objectPosition } : undefined}
+                                className="w-full h-full object-cover"
+                              />
                             </button>
                           ))}
                         </div>
@@ -186,10 +192,16 @@ export default function CompanyProfilePage() {
                             {t(op.desc)}
                           </p>
                         </div>
-                        <ul className="pt-3 border-t border-brand-gray-100 flex flex-wrap gap-3">
+                        <ul
+                          className={
+                            highlights.length > 4
+                              ? 'pt-3 border-t border-brand-gray-100 grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2.5'
+                              : 'pt-3 border-t border-brand-gray-100 flex flex-wrap gap-3'
+                          }
+                        >
                           {highlights.map((hl, i) => (
-                            <li key={i} className="inline-flex items-center gap-1.5 text-xs font-medium text-brand-gray-800">
-                              <CheckCircle2 className="w-3.5 h-3.5 text-copper shrink-0" aria-hidden="true" />
+                            <li key={i} className="flex items-start gap-1.5 text-xs font-medium text-brand-gray-800 leading-snug">
+                              <CheckCircle2 className="w-3.5 h-3.5 text-copper shrink-0 mt-0.5" aria-hidden="true" />
                               <span>{hl}</span>
                             </li>
                           ))}

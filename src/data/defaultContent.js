@@ -263,13 +263,48 @@ export const defaultCmsContent = {
         id: 'Layanan kepatuhan K3, inspeksi keselamatan kerja, audit teknis, dan pendampingan sistem manajemen keselamatan untuk lokasi industri maupun tambang.',
       },
       highlights: {
-        en: ['Regulatory K3 compliance', 'Hazard & risk assessment', 'Workplace safety audits'],
-        id: ['Kepatuhan regulasi K3', 'Asesmen risiko & bahaya', 'Audit keselamatan lingkungan kerja'],
+        en: [
+          'Regulatory K3 compliance',
+          'Hazard & risk assessment',
+          'Workplace safety audits',
+          'Medical Check-Up Data Management & Analysis',
+          'Health Risk Assessment (HRA)',
+          'Health Impact Assessment (HIA)',
+          'Industrial Ventilation Evaluation',
+          'Hearing Conservation Program (HCP)',
+          'Respiratory Protection Program (RPP)',
+          'CSMS Assistance Program',
+          'Food Safety Management System',
+        ],
+        id: [
+          'Kepatuhan regulasi K3',
+          'Asesmen risiko & bahaya',
+          'Audit keselamatan lingkungan kerja',
+          'Pengelolaan dan Analisis Data Medical Check Up',
+          'Health Risk Assessment (HRA)',
+          'Health Impact Assessment (HIA)',
+          'Evaluasi Ventilasi Industri',
+          'Hearing Conservation Program (HCP)',
+          'Respiratory Protection Program (RPP)',
+          'Program Pendampingan CSMS',
+          'Food Safety Management System',
+        ],
       },
       images: [
-        { src: '/assets/img/portrait-engineers-work-hours-job-site.jpg', alt: 'Safety specialist overseeing industrial job site compliance' },
-        { src: '/assets/img/heavy-machinery-used-construction-industry-engineering.jpg', alt: 'Heavy industrial fleet under safety supervision' },
-        { src: '/assets/img/mining-1.jpg', alt: 'Loader operating in compliance with site safety standards' },
+        {
+          src: '/assets/img/pjk3-safety-inspection.jpg',
+          alt: 'K3 occupational safety officer conducting industrial compliance audit and PPE inspection',
+          objectPosition: 'center 18%',
+        },
+        {
+          src: '/assets/img/pjk3-medical-checkup.jpg',
+          alt: 'Occupational health medical check-up and clinical blood pressure screening for workforce',
+        },
+        {
+          src: '/assets/img/pjk3-ppe-hearing.jpg',
+          alt: 'Industrial worker equipping hearing protection earmuffs and safety goggles for HCP compliance',
+          objectPosition: 'center 20%',
+        },
       ],
     },
     {
@@ -291,8 +326,25 @@ export const defaultCmsContent = {
         id: ['Personel jasa keamanan terlatih', 'Pengendalian hama & vektor terpadu', 'Perlindungan fasilitas berkelanjutan'],
       },
       images: [
-        { src: '/assets/img/mining-5.jpg', alt: 'Protected industrial extraction zone and heavy asset perimeter' },
-        { src: '/assets/img/mining-3.jpg', alt: 'Secured open-pit logistics corridor at dusk' },
+        {
+          src: '/assets/img/security-guard-patrol.jpg',
+          alt: 'Uniformed corporate security officer communicating via walkie-talkie on facility patrol',
+          objectPosition: 'center 18%',
+        },
+        {
+          src: '/assets/img/pest-control-fumigation.jpg',
+          alt: 'Pest control technician in full protective suit and respirator performing facility fumigation',
+          objectPosition: 'center 18%',
+        },
+        {
+          src: '/assets/img/security-cctv-surveillance.jpg',
+          alt: 'Dual industrial CCTV surveillance cameras safeguarding commercial facility perimeter',
+        },
+        {
+          src: '/assets/img/pest-control-spraying.jpg',
+          alt: 'Integrated pest control and facility hygiene specialist applying targeted disinfection spray',
+          objectPosition: 'center 20%',
+        },
       ],
     },
     {

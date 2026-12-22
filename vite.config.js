@@ -23,10 +23,9 @@ export default defineConfig({
     port: 5173,
     open: false,
     watch: {
-      // Binary assets and PDFs in public/ do not need OS file-watch handles
+      // PDFs in public/docs/ can hold OS file locks and do not need file-watch handles
       ignored: [
-        /[\\/]public[\\/](assets|docs)([\\/]|$)/,
-        '**/public/assets/**',
+        /[\\/]public[\\/]docs([\\/]|$)/,
         '**/public/docs/**',
         '**/dist/**',
       ],
