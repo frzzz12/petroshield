@@ -366,8 +366,15 @@ export const defaultCmsContent = {
         id: ['Program kesehatan kerja preventif', 'Budaya kerja bugar & produktif', 'Pengelolaan lingkungan bertanggung jawab'],
       },
       images: [
-        { src: '/assets/img/mining-6.jpg', alt: 'Panoramic view of orderly operations and rehabilitated benches' },
-        { src: '/assets/img/portrait-engineers-work-hours-job-site.jpg', alt: 'Healthy, safety-equipped workforce overseeing operations' },
+        {
+          src: '/assets/img/wellness-group-fitness.jpg',
+          alt: 'Outdoor corporate group fitness and wellness exercise session for workforce vitality',
+          objectPosition: 'center 35%',
+        },
+        {
+          src: '/assets/img/wellness-healthy-nutrition.jpg',
+          alt: 'Fresh fruits, vegetables, and balanced healthy nutrition supporting corporate wellness programs',
+        },
       ],
     },
   ],
